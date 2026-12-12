@@ -1,0 +1,1729 @@
+<!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MixPilot AI — Marketing Strategy Simulator</title><meta name="description" content="Simulate your four Ps, compare financial outcomes and optimize advertising across 13 industry presets or a custom industry. Created by Prem Kakulte."><meta property="og:title" content="MixPilot AI — Marketing Strategy Simulator"><meta property="og:description" content="Model prices, demand, profit and marketing spend in one interactive workspace."><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0a10'/%3E%3Cpath d='m5 23 6-15h4l-6 15zm8 0 6-15h4l-6 15zm8 0 6-15h2l-6 15z' fill='%2387ebff'/%3E%3C/svg%3E"><style>:root{color-scheme:dark;--ink:#f7f5ff;--muted:#c4c5da;--green:#87ebff;--line:#bfc8ff35;--paper:#0b0a10;--lime:#87ebff;--glass:rgba(255,255,250,.71);font:16px/1.55 "Inter","Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--paper)}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:radial-gradient(ellipse at 78% 8%,#34246a 0,transparent 42rem),var(--paper)}button,input,select{font:inherit}button,a{touch-action:manipulation}button,.linkbtn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:.62em 1.12em;border:1px solid var(--line);border-radius:999px;background:var(--glass);color:var(--ink);font-size:.88rem;font-weight:600;cursor:pointer;text-decoration:none}button:hover,.linkbtn:hover{background:#272441;border-color:#87ebff}button:disabled{cursor:default;opacity:.52}.primary,button.active{background:var(--ink);color:#fff;border-color:var(--ink)}.primary:hover,button.active:hover{background:#273555}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #87ebff;outline-offset:3px}.mast,nav,main,footer{width:min(1280px,94%);margin:auto}.mast{padding:17px 0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:12px}.brand{display:inline-flex;align-items:center;gap:.35em;font-size:1.32rem;font-weight:780;letter-spacing:-.07em;color:var(--ink);text-decoration:none}.brand span{color:var(--green)}.brand i{width:26px;height:26px;display:inline-block;background:repeating-linear-gradient(117deg,var(--green) 0 4px,transparent 4px 6px);border-radius:45% 8% 45% 8%;transform:skew(-9deg)}.headlinks,.actions,.account-header,.account-menu,.account-links,.switches{display:flex;gap:.55rem;align-items:center;flex-wrap:wrap}.headlinks a{font-size:.85rem;color:var(--muted);text-decoration:none;padding:.4rem}.headlinks a:hover{text-decoration:underline}nav{display:flex;gap:6px;flex-wrap:wrap;padding:14px 0}nav button{font-size:.79rem}.progress i{display:block;height:2px;background:var(--green)}main{padding:42px 0 24px;min-height:67vh}main.home{padding-top:20px}.hero{position:relative;overflow:hidden;display:grid;align-items:center;grid-template-columns:1.08fr 1fr;gap:2%;padding:clamp(28px,4vw,66px);border-radius:28px;color:#f7f5ff;background:radial-gradient(ellipse at 88% 26%,#34246a,transparent 54%),#0b0a10}.hero .eyebrow{color:#87ebff}.eyebrow,.mono,small,.legend{font:500 .72rem/1.5 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.025em}.eyebrow{color:var(--green);text-transform:uppercase;letter-spacing:.12em;font-weight:700;margin-bottom:.6rem}.hero h1{font-size:clamp(3.3rem,6.4vw,6.35rem);line-height:.98;letter-spacing:-.075em;margin:24px 0;font-weight:520}.hero h1 em{font-family:Georgia,serif;font-weight:400;color:var(--lime);letter-spacing:-.085em}.hero p{max-width:47ch;color:#c4c5da}.hero .actions{margin:27px 0 10px}.hero .primary{background:var(--lime);border-color:var(--lime);color:var(--ink)}.hero button:not(.primary){color:white;background:#ffffff12;border-color:#ffffff45}.instrument{position:relative;isolation:isolate;overflow:hidden;border-radius:22px;min-width:0;background:linear-gradient(145deg,#7b61ff25,#0b0a1030);border:1px solid #c6e8ff40;box-shadow:inset 0 1px 1px #ffffff32;backdrop-filter:blur(14px)}.instrument:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#b5c9ff0d 1px,transparent 1px),linear-gradient(90deg,#b5c9ff0d 1px,transparent 1px);background-size:26px 26px}.instrument .topline,.instrument .caption{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:13px 18px;color:#ecf5df;font-size:.7rem}.topline b:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--lime);margin-right:8px}.instrument .caption{border-top:1px solid #ffffff25}.instrument .caption button{font-size:.7rem;padding:4px 10px}.band{padding:38px 0 14px}.bandhead{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:18px}.bandhead p{max-width:46ch;margin:0}h2,h3,p{margin-top:0}h2{font-size:clamp(2rem,3.4vw,3.4rem);font-weight:520;line-height:1.08;letter-spacing:-.06em;margin-bottom:.65rem}h3{font-size:1.18rem;line-height:1.2;letter-spacing:-.035em}p,.muted,.note,small{color:var(--muted)}.grid,.split,.categories,.fields,.toolgrid{display:grid;gap:14px}.grid{grid-template-columns:repeat(4,minmax(0,1fr));margin:16px 0}.split,.fields{grid-template-columns:repeat(2,minmax(0,1fr))}.categories{grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr))}.category{justify-content:start;border-radius:16px;text-align:left}.category small{margin-left:auto;font-size:.64rem}.emoji{font-size:1.4rem}.card,.tool,.tile,.account-item,.account-note,details,.paper{border:1px solid #bfc8ff35;border-radius:18px;background:var(--glass);padding:clamp(16px,2vw,28px);min-width:0}.toolgrid{grid-template-columns:1.2fr 1fr 1fr}.tool{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;min-height:173px;text-align:left;overflow:hidden}.tool svg{width:35px;height:35px;color:var(--green)}.tool span{font-size:1.34rem;letter-spacing:-.04em}.tool small{font-family:inherit;font-size:.84rem;display:block;font-weight:400}.tool:after{content:"↗";position:absolute;right:17px;top:14px}.tool:first-child{background:#282343}.card,.category,.tool{background-image:radial-gradient(320px circle at var(--mx,-600px) var(--my,-600px),#87ebff19,transparent 70%)}.metric{font-size:clamp(1.2rem,2.35vw,2.6rem);letter-spacing:-.055em;overflow-wrap:anywhere;font-weight:550}.good,.accent{color:var(--green)}.bad,.account-danger{color:#ff91ac}.line{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #c6e8ff30}.line b{text-align:right}.bar{height:5px;background:#36344f;border-radius:3px;margin:7px 0 12px}.bar i{display:block;height:100%;background:#2fd3f2;border-radius:3px}.chart{width:100%;height:auto}.split+.card,.card+.split,.toolgrid+.actions{margin-top:16px}.control{margin:15px 0}.control label{display:flex;justify-content:space-between;gap:10px}.control input{width:100%;accent-color:var(--green)}label{display:block;font-size:.88rem;font-weight:600;margin-bottom:5px}input:not([type=range]):not([type=checkbox]),select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:#111022;color:var(--ink)}input:disabled{opacity:.65}.note{font-size:.85rem;margin-top:16px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:.88rem}th,td{padding:10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--muted)}details{margin:8px 0;padding:13px 18px}summary{cursor:pointer;font-weight:600}details p{margin:10px 0 0}footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding:18px 0 32px}dialog{box-sizing:border-box;width:min(600px,94vw);max-height:88dvh;border:1px solid var(--line);border-radius:20px;background:var(--paper);color:var(--ink);padding:22px}dialog::backdrop{background:#070615cc}.account-top{display:flex;justify-content:space-between;margin-bottom:20px}.account-form,.account-list{display:grid;gap:8px;margin:15px 0}.account-note{font-size:.84rem;background:#232339}.account-links,.account-menu,.account-item{margin:12px 0}.account-item small{display:block}.account-item button{margin:6px 5px 0 0}.account-menu button{font-size:.76rem}.chart text{fill:#c4c5da}.chart polyline,.chart circle{stroke:#87ebff}.chart circle{fill:#87ebff}.chart path{stroke:#464360}.chiprow{display:flex;gap:8px;flex-wrap:wrap}.chiprow span{border:1px solid var(--line);border-radius:50px;padding:5px 12px;font-size:.8rem}.status{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#272441;color:#fff;padding:8px 18px;border-radius:12px;z-index:10}.status:empty{display:none}#report{overflow-wrap:anywhere}#report h3{margin:1.5em 0 .4em}#report pre{white-space:pre-wrap;font:inherit}.legal{margin:30px 0}.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:5px;z-index:20;background:#272441;padding:12px}
+@media(max-width:820px){.hero{grid-template-columns:1fr  .85fr;padding:25px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.headlinks{display:none}.bandhead{align-items:start;flex-direction:column;gap:.5rem}.toolgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero h1{font-size:3.5rem}}@media(max-width:620px){.mast,nav,main,footer{width:92%}.mast{padding:12px 0}.account-header button{font-size:.76rem}.hero{grid-template-columns:1fr;padding:24px 19px;gap:14px;border-radius:19px}.hero h1{font-size:clamp(2.9rem,12vw,4rem);margin:17px 0}.hero .actions{margin:14px 0}.toolgrid,.split,.fields{grid-template-columns:1fr}.tool{min-height:112px}.tool svg{width:25px;height:25px}.grid{gap:8px}.grid .card{padding:12px}.categories{grid-template-columns:1fr 1fr;gap:7px}.category{padding:10px;flex-wrap:wrap}.category small{display:none}nav{flex-wrap:nowrap;overflow-x:auto}nav button{white-space:nowrap}.brand{font-size:1.15rem}main{padding-top:24px}.hero p{font-size:.94rem}}@media print{body,main,#report{background:white;color:black}.mast,nav,footer,.progress,.actions,.status,.skip,dialog,main>h2,main>.eyebrow{display:none!important}main{width:100%;padding:0}#report{border:0;padding:0}#report h3{break-after:avoid}.line{break-inside:avoid}}
+.mast{position:relative}.account-header{padding:4px;border:1px solid #c6e8ff33;border-radius:999px;background:linear-gradient(145deg,#ffffff18,#7b61ff12);box-shadow:inset 0 1px 1px #e5f4ff33,0 3px 12px #05041438;backdrop-filter:blur(15px) saturate(1.3)}.account-header #accountOpen{border-color:transparent;background:transparent}.instrument{box-shadow:inset 0 1px 2px #87ebff40,inset 1px 0 1px #c8beff23,0 14px 40px #00001052}.tool{transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .16s ease-out,box-shadow .16s}.tool:hover{box-shadow:0 8px 20px #03020c47}.category:hover,.card:hover,.tool:hover{background-image:radial-gradient(240px circle at var(--mx,-600px) var(--my,-600px),#87ebff1f,transparent 70%)}@media(prefers-reduced-motion:reduce){.tool{transform:none;transition:none}.card,.category,.tool{background-image:none!important}}
+
+:root{--paper:#0b0a10;--ink:#f7f5ff;--muted:#bfc2d8;--green:#87ebff;--line:#bcc9ff30;--glass:#ffffff12;--cyan:#2fd3f2;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,"Helvetica Neue",Arial,sans-serif}
+body{isolation:isolate;min-height:100vh;background:var(--paper)}
+.atmosphere{position:fixed;inset:0;overflow:hidden;z-index:-1;pointer-events:none;background:linear-gradient(140deg,#0b0a10,#101022)}
+.atmosphere i{position:absolute;inset:-35% 18% 14% -25%;background:radial-gradient(ellipse,#215b8399,transparent 64%);animation:drift 16s ease-in-out infinite alternate}
+.atmosphere i:nth-child(2){inset:6% -25% -25% 28%;background:radial-gradient(ellipse,#5035ac94,transparent 63%);animation-delay:-9s}
+.atmosphere i:nth-child(3){inset:18% 32% -20% -22%;background:radial-gradient(ellipse,#17416579,transparent 67%);animation-delay:-5s}
+@keyframes drift{to{transform:translate3d(9%,6%,0) scale(1.14)}}
+.mast,main,footer{width:min(1350px,94vw)}.mast{position:sticky;top:12px;z-index:9;margin:16px auto 0;padding:8px 13px 8px 21px;gap:12px}
+.mast,.hero,.card,.tool,.category,details,dialog,.account-item,.account-note,.instrument,.status,.runbar,button:not(.primary,.active,[data-slice]),select{
+ background:radial-gradient(260px circle at var(--mx,-600px) var(--my,-600px),#87ebff19,transparent 80%),linear-gradient(120deg,#30304abf,#1b1a30b5 70%,#232039c2);
+ border:1px solid #d7e3ff33;box-shadow:inset 0 1px 1px #e5f4ff33,inset 0 -1px 2px #7b61ff19,0 8px 28px #05030c44,0 2px 4px #05030c36;
+ -webkit-backdrop-filter:blur(23px) saturate(145%);backdrop-filter:blur(23px) saturate(145%);border-radius:25px}
+.brand{white-space:nowrap;font-weight:740;font-size:1.17rem}.brand i{background:repeating-linear-gradient(117deg,#2fd3f2 0 4px,transparent 4px 6px);box-shadow:none}.brand span{color:#87ebff}
+.mast nav{width:auto;flex:1;display:flex;justify-content:center;flex-wrap:nowrap;padding:0;gap:2px;position:relative}
+button,.linkbtn{min-height:40px;transition:translate .22s,transform .25s,box-shadow .22s,background-color .25s;position:relative}
+button:hover,.linkbtn:hover{border-color:#87ebff9c;box-shadow:0 6px 15px #2fd3f21a;background-color:#303151}
+button:not(.primary,.active,[data-slice]){border-radius:999px}
+button.primary,.hero button.primary{border:1px solid #d4f6ff;color:#121129;background:linear-gradient(115deg,#f5fcff,#a4efff);box-shadow:inset 0 1px 1px #ffffff90,0 5px 14px #2fd3f238}
+button.primary:hover,.hero button.primary:hover{background:linear-gradient(108deg,#a4efff,#ffffff,#a4efff);background-size:200% 100%;animation:sweep .7s both}
+@keyframes sweep{to{background-position:100% 50%}}
+button:active:not(:disabled){transform:scale(.96)}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible,canvas:focus-visible{outline:3px solid #87ebff;outline-offset:3px}
+.ico{width:18px;height:18px;flex-shrink:0;vertical-align:middle}
+.mast nav button,.mast nav button:not(.primary,.active,[data-slice]){white-space:nowrap;background:transparent;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;color:#c6c8e0;font-size:.81rem;font-weight:520;padding:9px clamp(7px,.84vw,15px);border-radius:40px}
+.mast nav button.active{background:linear-gradient(110deg,#f5fcff,#a4efff);color:#121129;view-transition-name:active-tab}.mast nav button:hover:not(.active){background:#87ebff16}
+.mast nav button .ico{display:none}.account-header{padding:0;background:none;border:0;box-shadow:none}.account-header #accountOpen{background:#ffffff13;border:1px solid #c6e8ff42}
+main{padding:30px 0}main.home{padding-top:28px}.heading,.row,.brief,.gaugeRow,.runbar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h2{font-size:clamp(1.7rem,2.65vw,2.65rem);font-weight:630;letter-spacing:-.055em}h3{font-weight:570;letter-spacing:-.03em}
+.heading h2,.heading p,.row h3,.brief p{margin:0}.heading p,.brief p{font-size:.9rem;margin-top:4px}
+.card,.tool,.category,.instrument{transition:transform .28s ease,box-shadow .3s ease}
+.card{padding:clamp(18px,1.8vw,26px)}.grid{gap:16px;margin:21px 0 16px}.grid .card{position:relative;overflow:hidden}.grid .card:first-child{background:radial-gradient(circle at 85% 5%,#87ebff28,transparent 50%),linear-gradient(135deg,#1e475d,#352761)}
+.grid .card:first-child small{color:#d0f6ff}.grid .card small:first-child{font-family:inherit;font-size:.9rem;letter-spacing:-.01em;font-weight:530;color:#e3e5f5}
+.metric{font-size:clamp(1.45rem,2.65vw,2.65rem);font-weight:610;font-variant-numeric:tabular-nums;letter-spacing:-.055em;line-height:1.45}
+.insights{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:16px;margin:16px 0}.insights .card+.card,.grid .card+.card,.split .card+.card{margin:0}
+.plot select{width:auto;max-width:52%;padding:7px 11px;font-size:.86rem;border-radius:15px}
+.readout{margin-top:12px}.readout strong{font-size:1.35rem;letter-spacing:-.04em}#curve{display:block;width:100%;height:clamp(150px,14vw,210px);touch-action:pan-y;cursor:crosshair}
+#trend{stroke-dasharray:1;animation:trace 1.05s ease-out backwards}#area{animation:fade .8s .14s backwards}#curve:hover #area{opacity:.65}#area{transition:opacity .2s}
+@keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes fade{from{opacity:0}}
+#scrub{margin:0;width:100%;height:14px;accent-color:var(--cyan)}.gaugeRow{justify-content:start;border-top:1px solid var(--line);margin-top:16px;padding-top:12px;font-size:.84rem}
+.gaugeRow svg{width:85px;flex-shrink:0}.gaugeRow b{font-size:1.2rem}#needle{transform-origin:56px 56px;transition:transform .63s cubic-bezier(.2,.8,.23,1.22);animation:gauge .9s ease-out backwards}@keyframes gauge{from{transform:rotate(-90deg)}}
+.wheel{width:min(190px,70%);position:relative;margin:4px auto}.wheel svg{display:block;width:100%;transform:rotate(-.001deg);animation:unfurl .82s ease-out}.wheel div{position:absolute;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none}.wheel strong{font-size:1.15rem;letter-spacing:-.04em}.slice{cursor:pointer;transition:stroke-dasharray .38s,stroke-dashoffset .38s,opacity .25s}
+@keyframes unfurl{from{transform:rotate(-100deg) scale(.6);opacity:0}}
+.allocation button[data-slice]{width:100%;display:flex;justify-content:start;border:none;background:transparent;border-radius:10px;font-size:.87rem;font-weight:450;padding:5px 9px;min-height:31px}
+.allocation button[data-slice]:hover{background:#87ebff12}.allocation button i{height:10px;width:10px;border-radius:50%}.allocation button b{margin-left:auto;font-variant-numeric:tabular-nums}
+.brief{margin:16px 0 30px}.brief button{flex-shrink:0}.brief .ico{color:#87ebff}
+.hero{color:var(--ink);margin:24px 0;background:linear-gradient(118deg,#18172ae6,#28214bbe 65%,#193450ab)}
+.hero h1{font-size:clamp(2.8rem,5vw,5rem)}.hero h1 em{color:#87ebff}.hero .eyebrow,.eyebrow{color:#87ebff}.hero p,.instrument .topline,.instrument .caption{color:var(--muted)}.hero button:not(.primary){background:#ffffff12;color:var(--ink);border-color:#ffffff57}.topline b:before{background:#2fd3f2}.instrument .caption{border-color:var(--line)}
+.tool:first-child{background:linear-gradient(130deg,#1b203c,#344268)}.toolgrid .tool:not(.primary,.active,[data-slice]),.categories .category:not(.primary,.active,[data-slice]){border-radius:23px;background-color:#28254577}
+.tool .mini{position:absolute;right:15%;top:9%;width:68px;height:58px;animation:floatMini 4s ease-in-out infinite alternate}
+.mini i{position:absolute;inset:4px 8px;border-radius:10px;transform:rotateX(55deg) rotateZ(-38deg);background:linear-gradient(125deg,#89edff,#7b61ff70);border:1px solid #87ebffb0;box-shadow:inset 2px 2px 3px #bcf3ff70,0 3px 7px #2fd3f222}.mini i:nth-child(2){translate:0 9px;opacity:.7}.mini i:nth-child(3){translate:0 18px;opacity:.45}.tool:nth-child(2) .mini i{border-radius:50%;filter:hue-rotate(42deg)}.tool:nth-child(3) .mini{rotate:22deg;animation-delay:-2s}
+@keyframes floatMini{to{transform:translateY(-5px) rotate(7deg)}}
+.line,td,th,footer{border-color:var(--line)}.bar{background:#35344f}.bar i,.progress i{background:linear-gradient(90deg,#2fd3f2,#7b61ff);animation:grow .65s ease-out;transform-origin:left}@keyframes grow{from{transform:scaleX(0)}}
+.good{color:#7ee9c1}.bad,.account-danger{color:#ff94ab}.accent{color:#87ebff}
+input:not([type=range]):not([type=checkbox]),select{border-radius:14px;background:#100f21bf;border:1px solid #c6e8ff39;transition:box-shadow .25s,border-color .25s}
+input:focus,select:focus{box-shadow:0 0 0 5px #2fd3f224;border-color:#2fd3f2}input[type=checkbox]{accent-color:#87ebff}
+.control input{appearance:none;height:8px;margin:12px 0;background:linear-gradient(to right,#7b61ff,#8f7bff var(--fill),#403e58 var(--fill));border-radius:20px;box-shadow:inset 0 1px 2px #07041650}
+.control input::-webkit-slider-thumb{appearance:none;width:23px;height:23px;border:2px solid white;border-radius:50%;background:radial-gradient(circle at 30% 21%,white,#8be8ffdd 48%,#2fd3f2);box-shadow:0 2px 6px #03031475;transition:transform .25s cubic-bezier(.2,.9,.3,1.9)}
+.control input::-moz-range-thumb{background:#87ebff;border:2px solid white;border-radius:50%;width:19px;height:19px}.control input:active::-webkit-slider-thumb{transform:scale(1.2)}
+.control b{transition:transform .22s,background .22s;border-radius:12px;padding:1px 8px}.control:focus-within b{background:#344268;transform:scale(1.08)}
+.runbar{position:sticky;top:88px;z-index:5;padding:10px 14px;margin:14px 0}.runbar strong{font-size:.94rem}.runbar button{flex-shrink:0}.runbar.busy{animation:activate .54s ease-out;background:linear-gradient(120deg,#21203c,#25506a,#21203c);background-size:200% 100%}
+@keyframes activate{from{transform:scale(.97);background-position:100% 0}}
+dialog{background:#1b192ff5;box-shadow:0 20px 90px #03020e85}dialog::backdrop{background:#05041399;backdrop-filter:blur(9px)}
+dialog[open],details[open]>:not(summary),#accountContent>h2,.status:not(:empty){animation:pop .32s ease-out}
+.status{color:#f7f5ff;z-index:55;bottom:26px;backdrop-filter:blur(28px);background:#26243ef5}.status:empty{display:none}
+@keyframes pop{from{opacity:0;scale:.93;filter:blur(4px)}}
+[data-enter]{animation:rise .52s cubic-bezier(.2,.8,.25,1.1) var(--delay,0s) backwards}
+@keyframes rise{from{opacity:0;transform:perspective(900px) translateY(18px) rotateX(5deg) scale(.98);box-shadow:none}}
+@media(hover:hover) and (pointer:fine){.grid .card:hover,.insights .card:hover,.category:hover,.tool:hover,.instrument:hover{transform:perspective(1050px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-2px);box-shadow:0 14px 32px #05041360,inset 0 1px 0 #e5f4ff54}.metric{transition:translate .25s}.grid .card:hover .metric{translate:var(--shift,0px) 0}}
+.lens-pointer{position:fixed;pointer-events:none;left:0;top:0;z-index:60;opacity:0;width:29px;height:29px;border-radius:50%;border:1px solid #87ebffac;background:#fff2;box-shadow:inset 0 1px 3px white,0 1px 9px #2fd3f22e;transition:width .2s,height .2s,opacity .2s}
+.lens-pointer:after{content:"";position:absolute;inset:calc(50% - 2px);border-radius:50%;background:#7b61ff}.lens-pointer.lit{opacity:1}.lens-pointer.over{width:41px;height:41px}
+.ripple{position:fixed;width:14px;height:14px;margin:-7px;pointer-events:none;z-index:65;border-radius:50%;border:1px solid #2fd3f2;background:#2fd3f22f;animation:wave .53s ease-out forwards}@keyframes wave{to{opacity:0;transform:scale(5)}}
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at center,#ffe6d9,#fafafa 57%,#e8e4f2);display:grid;place-items:center}
+@media(min-width:761px){.mast{view-transition-name:top-nav}::view-transition-old(root){animation:depart .25s both}::view-transition-new(root){animation:appear .46s .1s backwards}::view-transition-group(active-tab){animation-duration:.44s}}
+@keyframes depart{to{transform:perspective(900px) translateZ(-35px);opacity:0;filter:blur(3px)}}@keyframes appear{from{opacity:0;transform:scale(.98)}}
+@media(max-width:1120px){.mast nav button{font-size:.76rem}.mast nav button span{display:none}.mast nav button .ico{display:block}.mast nav button{min-width:38px}.mast nav button.active span{display:inline}}
+@media(max-width:760px){body{padding-bottom:86px}.mast{position:relative;top:0;padding:9px 12px;margin-top:9px;backdrop-filter:none;-webkit-backdrop-filter:none}.mast nav:not([hidden]){position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:3%;width:94%;z-index:20;gap:2px;padding:6px;overflow:auto;justify-content:flex-start;border:1px solid #c6e8ff42;border-radius:28px;background:#17162df5;box-shadow:0 7px 30px #00001066;backdrop-filter:blur(16px)}.mast nav button{flex:1 0 38px}.mast nav button.active span{display:none}.heading,.brief{align-items:flex-start;flex-direction:column}.heading .actions{gap:6px}.heading .actions button{font-size:.77rem;padding:8px 12px}.insights{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid .card{padding:14px}.grid .card small:first-child{font-size:.79rem}.metric{font-size:clamp(1.1rem,5vw,1.6rem)}.runbar{top:8px}.runbar strong{font-size:.77rem}.status{bottom:85px}.tool .mini{scale:.65;top:0}.hero{grid-template-columns:1fr}.mast .brand{font-size:1.08rem}.mast .account-header button{padding:7px 12px}.card,.tool,.category{backdrop-filter:none;-webkit-backdrop-filter:none}.gaugeRow small{font-size:.64rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;transform:none!important}.lens-pointer{display:none!important}.status{left:5%;right:5%;text-align:center}}
+@media(pointer:coarse){.lens-pointer{display:none}}
+@media print{.mast,#intro,.atmosphere,.lens-pointer,.runbar,.ripple{display:none!important}body{padding:0}#report{box-shadow:none;background:white;border:none}*{animation:none!important}}
+
+.opening{overflow:hidden}.opening [data-enter],.opening #trend,.opening .wheel svg,.opening #needle{animation-play-state:paused}
+.card+.actions,.card .actions,.card+.card{margin-top:16px}.compact .card{padding:14px}.compact .grid,.compact .split{gap:9px}
+@media(max-width:760px){.mast{transform:none!important}.mast nav button{min-width:39px}.account-header{flex-wrap:nowrap}}
+@media(min-width:761px) and (max-width:1120px){.mast nav button.active span{display:none}}
+@media(max-width:400px){.mast nav button,.mast nav button:not(.primary,.active,[data-slice]){padding:7px;flex:1 0 30px;min-width:30px}.card{padding:14px}.hero{padding:18px}}
+@media(max-width:620px){.tool .mini{right:12%;top:0}.hero h1{font-size:clamp(2.3rem,11vw,3.2rem)}}
+@media(prefers-reduced-motion:reduce){#needle{transform:var(--angle)!important}.wheel svg{transform:none!important}}
+.shortcuts{margin:0 0 24px}section[id]{scroll-margin-top:104px}.plot #compareCurve{width:100%;max-width:100%;margin:10px 0 0;background:#111023ca}
+.calculating #live{transform:scale(.986);opacity:.76}#live{transition:transform .18s,opacity .18s}
+.grid .card:first-child::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(106deg,transparent 38%,#ffffff26 49%,transparent 60%);transform:translateX(125%);animation:shine 1.1s .45s backwards}
+@keyframes shine{from{transform:translateX(-125%)}}
+@media(min-width:1121px) and (max-width:1250px){.mast nav button,.mast nav button:not(.primary,.active,[data-slice]){padding:8px;font-size:.76rem}}
+@media(max-width:760px){.mast nav button,.mast nav button:not(.primary,.active,[data-slice]){padding:7px;flex:1 0 31px;min-width:31px}.mast nav button span{display:none}.mast nav button .ico{display:block}.mast nav button.active span{display:none}.mast .account-header{border:0}.grid .card small:first-child{font-size:.76rem}.plot .row{flex-wrap:wrap}.row h3{font-size:1.02rem}}
+@media(prefers-reduced-motion:reduce){.grid .card:first-child::after{display:none}}
+#intro{overflow:hidden;background:radial-gradient(ellipse at 45% 45%,#fff 0%,#fff5ed 41%,#f3edf4 80%,#ebeaf2)}
+#intro .brand{font-size:clamp(1.95rem,6.2vw,5.3rem);letter-spacing:-.06em;position:relative;z-index:2;gap:.24em;font-weight:800}
+#intro .brand b{display:inline-block;font-weight:inherit;transform-origin:50% 90%}
+#intro .brand span{display:flex;color:#19191c}
+#intro .brand b:nth-last-child(-n+2){color:#ee6027}
+#intro .brand i{width:1.1em;height:1.1em}
+#intro .orbit{position:absolute;width:min(70vw,530px);aspect-ratio:1;border-radius:50%;border:1px solid #fff;box-shadow:inset 8px 3px 16px #ffb4923b,0 5px 19px #f0af8a2e;pointer-events:none}
+#intro .orbit:nth-child(2){width:min(95vw,730px)}
+#intro .orbit:nth-child(3){width:min(120vw,950px)}
+#intro .glint{position:absolute;inset:-10%;background:linear-gradient(112deg,transparent 37%,#ffede898 47%,#ffffffd4 51%,transparent 62%);pointer-events:none;mix-blend-mode:screen}
+#welcomeWaves{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.welcomeCenter{display:flex;flex-direction:column;align-items:center;gap:clamp(26px,5vh,48px);position:relative;z-index:2}
+#welcomeState{position:absolute;top:calc(100% + 12px);text-align:center;max-width:90%}.welcomeActions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;padding:0 12px}
+.welcomeActions button{min-height:49px;padding:12px 27px;font-size:1rem;min-width:142px}
+.welcomeActions button span{font-size:1.2em;line-height:1;transition:translate .24s}
+.welcomeActions button:hover span{translate:4px 0}
+#intro .orbit{pointer-events:none;opacity:0}
+#intro .glint{opacity:0}
+#intro .brand{isolation:isolate}
+@media(max-width:420px){.welcomeActions{gap:9px}.welcomeActions button{font-size:.91rem;padding:10px 16px;min-width:112px}}
+@media(prefers-reduced-motion:reduce){#welcomeWaves,#intro .glint,#intro .orbit{display:none}}
+
+.word-stage{position:relative;isolation:isolate;overflow:hidden;width:100%;height:clamp(210px,21vw,320px);display:grid;place-items:center;container-type:inline-size;touch-action:pan-y;background:radial-gradient(ellipse at 60% 50%,#7b61ff21,transparent 70%)}
+.word-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .45s;pointer-events:none}
+.word-stage .fallback{font:800 15cqw/1 Arial,sans-serif;letter-spacing:-.05em;white-space:nowrap;background:linear-gradient(120deg,#e9faff,#87ebff,#e9faff);background-clip:text;-webkit-background-clip:text;color:transparent;transition:opacity .3s}
+.word-stage.painted canvas{opacity:1}.word-stage.painted .fallback{opacity:0}
+.coordinates{position:absolute;top:0;left:0;color:#aaefff;white-space:nowrap;pointer-events:none;font:10px/1.1 ui-monospace,Menlo,monospace;letter-spacing:.05em}
+.instrument .caption{min-height:53px}.instrument .caption button{min-height:32px}
+.home>.hero{margin:0 0 32px}.home .heading{scroll-margin-top:105px}
+@media(max-width:620px){.word-stage{height:178px}.home>.hero{margin-bottom:22px}.instrument .caption{min-height:45px}.home .heading{scroll-margin-top:14px}}
+
+:root{accent-color:#87ebff}
+.mast,.runbar{background-color:#100f21b8}
+.mast nav button.active:hover{color:#121129}
+button.active:not([data-go]){background:#a4efff;color:#121129}
+select option{color:#f7f5ff;background:#1b192f}
+input::placeholder{color:#a5abc7;opacity:1}
+@media print{
+ :root{color-scheme:light;--ink:#171719;--muted:#454553;--line:#ccc}
+ body,main,#report{background:white!important;color:#171719!important}
+ #report .eyebrow,#report h2,#report h3,#report small,#report b{color:#171719}
+}
+/* The supplied Glacier palette is scoped to the welcome screen. */
+#intro{background:radial-gradient(ellipse at 8% 85%,#183953,transparent 55%),radial-gradient(ellipse at 95% 15%,#34246a,transparent 53%),#0b0a10}
+#ribbonGlow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#intro::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 52% 40% at center,#080819b0,transparent)}
+#intro .brand span{color:#fff;text-shadow:0 2px 20px #0b0a1066}
+#intro .brand b:nth-last-child(-n+2){color:#87ebff}
+#intro .brand i{background:repeating-linear-gradient(117deg,#90ebff 0 4px,transparent 4px 6px)}
+#intro .byline{margin:calc(-.52 * clamp(26px,5vh,48px)) 0 0;color:#f7f5ff;font-size:clamp(.92rem,1.35vw,1.15rem);font-weight:450;letter-spacing:.055em;text-shadow:0 1px 10px #0b0a10}
+#intro #welcomeLogin{background:linear-gradient(120deg,#ffffff26,#ffffff0f);border:1px solid #ffffff57;box-shadow:inset 0 1px 1px #ffffff30,0 4px 12px #0001;color:white}
+#intro #welcomeLogin:hover{background-color:#ffffff23}
+#intro #welcomeStart{background:linear-gradient(115deg,#f5fcff,#a4efff);color:#121129;border-color:#d4f6ff;box-shadow:0 5px 24px #2fd3f238}
+#intro #welcomeStart:hover{background:#fff}
+#intro #welcomeState{color:#f4f2ff}
+#intro .orbit{box-shadow:inset 8px 3px 16px #2fd3f22b,0 5px 19px #7b61ff30;border-color:#c6e8ff40}
+@media(max-width:620px){#intro::before{background:radial-gradient(ellipse 90% 35% at center,#080819bb,transparent)}}
+</style></head><body><div id="intro" role="region" aria-label="Welcome to MixPilot AI"><canvas id="ribbonGlow" aria-hidden="true"></canvas><canvas id="welcomeWaves" aria-hidden="true"></canvas><div class="orbit"></div><div class="orbit"></div><div class="orbit"></div><div class="welcomeCenter"><div class="brand" aria-label="MixPilot AI"><i></i><span aria-hidden="true"><b>M</b><b>I</b><b>X</b><b>P</b><b>I</b><b>L</b><b>O</b><b>T</b><b> </b><b>A</b><b>I</b></span><div class="glint"></div></div><p class="byline">by - Prem Kakulte</p><div class="welcomeActions"><button id="welcomeStart" class="primary">Start <span aria-hidden="true">→</span></button><button id="welcomeLogin" data-auth="login" aria-haspopup="dialog">Sign up / Sign in</button></div><small id="welcomeState" role="status"></small></div></div><div class="atmosphere" aria-hidden="true"><i></i><i></i><i></i></div><div id="lensPointer" class="lens-pointer" aria-hidden="true"></div><a class="skip" href="#main">Skip to content</a><header class="mast"><a class="brand" href="#home" aria-label="MixPilot AI home"><i></i>MixPilot <span>AI</span></a><nav id="nav" aria-label="Simulation workspace"></nav><div class="account-header"><button id="accountOpen">Account</button><button hidden id="launch" class="primary">Launch app ↗</button></div></header><div class="progress" aria-hidden="true" id="progress"></div><main id="main" tabindex="-1"></main><footer id="footer"></footer><div class="status" role="status" id="status"></div><script>
+'use strict';
+const $=id=>document.getElementById(id),steps=['Home','Business setup','4P simulator','Analytics','Scenario lab','Optimizer','Advisor','Reports'],channels=['Instagram','YouTube','Google Ads','TV','Outdoor'],eff=[1.12,1.18,1.35,.85,.67];
+const industries={'FMCG':[20,9,60000,120000,200000,1.35,.68],'Fashion & Apparel':[1200,510,1100,180000,120000,1.65,.73],'Food & Beverage':[250,100,4200,180000,60000,1.2,.58],'Electronics':[15000,10500,180,250000,120000,1.8,.5],'Retail & E-commerce':[850,420,1800,140000,100000,1.5,.8],"Healthcare & Wellness":[800, 300, 600, 140000, 50000, 1.1, 0.55],"Education & EdTech":[2500, 650, 200, 100000, 60000, 1.3, 0.7],"Travel & Hospitality":[3500, 1800, 220, 180000, 80000, 1.5, 0.65],"Real Estate":[25000, 9000, 20, 100000, 80000, 1.2, 0.5],"Automotive":[3500, 1800, 350, 180000, 70000, 1.2, 0.6],"Media & Entertainment":[350, 100, 3000, 120000, 90000, 1.4, 0.8],"Beauty & Personal Care":[650, 230, 1400, 100000, 80000, 1.4, 0.75],"Technology & SaaS":[1500, 250, 300, 130000, 70000, 1.3, 0.8],
+ 'Others':[500,250,1000,80000,40000,1.3,.65]};
+function industryName(model){
+ return model.industry==='Others' ? model.customIndustry?.trim()||'Others' : model.industry;
+}
+function focusIndustryName(){
+ if(s.industry!=='Others')return;
+ const input=$('customIndustry');
+ if(input){input.focus();input.select?.()}
+}
+const initial={industry:'FMCG',name:'My Business',product:'Soft drink',price:20,cost:9,base:60000,fixed:120000,budget:200000,discount:0,quality:50,packaging:50,distribution:100,online:40,allocation:[30,25,25,15,5]};let industryChosen=false;let s=structuredClone(initial),page=0,saved=[],opt=null;try{saved=JSON.parse(localStorage.getItem('mixpilot-scenarios')||'[]');if(!Array.isArray(saved))saved=[]}catch{};
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),money=x=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0}).format(x),num=x=>Math.round(x).toLocaleString('en-IN'),pct=x=>x===null?'N/A':(x*100).toFixed(1)+'%';
+function calc(a){let i=industries[a.industry],price=a.price*(1-a.discount/100),competitor=(a.competitor||i[0])/(a.baseCompetitor||i[0]),pf=Math.pow(Math.max(price,.01)/i[0],-(a.elasticity??i[5]))*Math.pow(competitor,.15),qf=1+(a.quality-50)*.004+(a.packaging-50)*.0025+((a.variety??50)+(a.differentiation??50)+(a.positioning??50)+(a.value??50)-200)*.0008,df=Math.pow(a.distribution/100,a.sensitivity??.6)*Math.pow((a.outlets??1)/(a.baseOutlets||1),.08)*Math.pow((a.coverage??100)*(a.availability??100)*(a.efficiency??100)/1e6,.25),sum=a.allocation.reduce((x,y)=>x+y,0),spend=a.allocation.map(v=>sum?a.budget*v/sum:0),ch=spend.map((v,j)=>eff[j]*(j<3?.8+a.online/200:1.2-a.online/200)*Math.log1p(v/Math.max(1,i[4]/3))),af=1+(a.responsiveness??i[6])*ch.reduce((x,y)=>x+y,0)/3,units=Math.round(Math.min(a.base*(a.capacity??5),a.base*pf*qf*df*af)),organic=Math.round(Math.min(a.base*(a.capacity??5),a.base*pf*qf*df)),revenue=units*price,variable=units*a.cost,contribution=revenue-variable,marketing=spend.reduce((x,y)=>x+y,0),profit=contribution-marketing-a.fixed,increment=contribution-organic*(price-a.cost);return{price,pf,qf,df,af,units,organic,revenue,variable,contribution,marketing,profit,increment,roi:marketing?(increment-marketing)/marketing:null,margin:revenue?profit/revenue:null,spend,ch}}
+function metric(k,v,n=''){return `<div class="card"><small>${k}</small><div class="metric">${v}</div><small>${n}</small></div>`}function metrics(r){return `<div class="grid">${metric('Estimated revenue',money(r.revenue),'Monthly')}${metric('Operating profit',`<span class="${r.profit>=0?'good':'bad'}">${money(r.profit)}</span>`,'After all modeled costs')}${metric('Units sold',num(r.units),'Estimated demand')}${metric('Marketing ROI',pct(r.roi),'Relative to no ads')}</div>`}function field(k,l,t='number'){return `<div><label for="f-${k}">${l}</label><input id="f-${k}" data-field="${k}" type="${t}" ${t==='number'?`min="${rangeLimits(k)[0]}" max="${rangeLimits(k)[1]}" step="any"`:''} value="${esc(s[k])}"></div>`}function slider(k,l,min,max,step,suffix=''){return `<div class="control"><label for="r-${k}">${l}<b class="accent" id="v-${k}">${num(s[k])}${suffix}</b></label><input id="r-${k}" type="range" data-slide="${k}" data-suffix="${suffix}" min="${min}" max="${max}" step="${step}" value="${s[k]}"></div>`}function line(k,v){return `<div class="line"><span class="muted">${k}</span><b>${v}</b></div>`}function bars(items){let max=Math.max(1,...items.map(x=>Math.abs(x[1])));return items.map(([k,v])=>`${line(k,money(v))}<div class="bar"><i style="width:${Math.abs(v)/max*100}%;${v<0?'background:#ffa4a8':''}"></i></div>`).join('')}
+
+const defaults={customIndustry:'',segment:'General consumers',market:'India',outlets:1,baseOutlets:1,route:'Direct and retail',variety:50,differentiation:50,positioning:50,value:50,availability:100,coverage:100,efficiency:100,capacity:5,competitor:0,baseCompetitor:0,pricing:'Standard',offer:'None',improvements:'',sensitivity:.6};
+const presets={'Digital-first':{allocation:[35,30,35,0,0]},'Discount-led':{discount:20},'Premium pricing':a=>({price:a.price*1.12}),'Low budget':a=>({budget:a.budget*.5}),'Distribution expansion':a=>({distribution:Math.min(300,a.distribution*1.25)}),'High ad investment':a=>({budget:a.budget*1.5}),'Balanced marketing':{allocation:[20,20,20,20,20]}};
+let limits=channels.map(()=>[0,100]),historyLog=[];
+function logEvent(msg){historyLog.unshift(msg);historyLog=historyLog.slice(0,12)}
+function announce(msg){$('status').textContent=msg;clearTimeout(announce.timer);announce.timer=setTimeout(()=>$('status').textContent='',3200)}
+function rangeLimits(k){return ({sensitivity:[0,3],capacity:[0,50],online:[0,100],elasticity:[0,5],responsiveness:[0,5],outlets:[0,1e7],baseOutlets:[1,1e7]})[k]||[0,1e10]}
+function hydrated(a){
+ if(!a||!Object.hasOwn(industries,a.industry))return null;
+ const model={...initial,...defaults,competitor:industries[a.industry][0],baseCompetitor:industries[a.industry][0],elasticity:industries[a.industry][5],responsiveness:industries[a.industry][6],...a};
+ for(const [k,v] of Object.entries({...defaults,...initial,elasticity:1,responsiveness:1})){if(typeof v==='number'&&(!Number.isFinite(model[k])||model[k]<0||model[k]>1e10))return null;if(typeof v==='string'&&typeof model[k]!=='string')return null}
+ for(const k of ['discount','quality','packaging','online','variety','differentiation','positioning','value','availability','coverage','efficiency'])if(model[k]>100)return null;
+ if(model.distribution>300||model.capacity>50||model.elasticity>5||model.responsiveness>5||model.sensitivity>3||model.baseOutlets<1)return null;
+ if(!Array.isArray(model.allocation)||model.allocation.length!==5||model.allocation.some(v=>!Number.isFinite(v)||v<0||v>100))return null;
+ return model;
+}
+function initialize(){s=hydrated(s);saved=saved.filter(x=>x&&typeof x.name==='string'&&hydrated(x.state)).map(x=>({...x,state:hydrated(x.state)}))}
+function bestMix(a,bounds=channels.map(()=>[0,100])){
+ const r=calc(a),total=a.allocation.reduce((x,y)=>x+y,0),weights=a.allocation.map(x=>total?100*x/total:0);
+ const valid=xs=>xs.every((v,j)=>v>=bounds[j][0]-1e-7&&v<=bounds[j][1]+1e-7);
+ let best=total&&valid(weights)?{allocation:[...a.allocation],result:r}:null;
+ function search(j,left,mix){if(j===4){const xs=[...mix,left];if(!valid(xs))return;const result=calc({...a,allocation:xs});if(!best||result.profit>best.result.profit)best={result,allocation:xs};return}for(let n=0;n<=left;n+=10)if(n>=bounds[j][0]&&n<=bounds[j][1])search(j+1,left-n,[...mix,n])}
+ search(0,100,[]);return best;
+}
+function optimizerPage(r){
+ const rows=channels.map((c,j)=>`<tr><th>${c}</th><td>${money(r.spend[j])}</td>${[0,1].map(n=>`<td><select aria-label="${c} ${n?'maximum':'minimum'} percent" data-limit="${j},${n}">${Array.from({length:11},(_,i)=>`<option value="${i*10}" ${limits[j][n]===i*10?'selected':''}>${i*10}%</option>`).join('')}</select></td>`).join('')}</tr>`).join('');
+ return `<div class="eyebrow">Budget optimizer</div><h2>Make your budget work harder.</h2><p>Test feasible channel mixes in 10% steps. Set a maximum of zero to exclude a channel.</p><div class="card">${field('budget','Monthly advertising budget (₹)')}${line('Current operating profit',money(r.profit))}<div class="scroll"><table><thead><tr><th>Channel</th><th>Current spend</th><th>Min.</th><th>Max.</th></tr></thead><tbody>${rows}</tbody></table></div><div class="actions"><button class="primary" id="optimize">Find optimal allocation →</button></div></div><div id="optOutput" aria-live="polite">${!opt?'':opt.error?`<p class="card">${opt.error}</p>`:`<section class="card"><h3>Recommended mix</h3>${line('Optimized profit',money(opt.result.profit))}${line('Profit change',money(opt.result.profit-r.profit)+' · '+pct(r.profit?(opt.result.profit-r.profit)/Math.abs(r.profit):null))}${channels.map((c,i)=>line(c,money(opt.result.spend[i])+' · '+pct(opt.allocation[i]/opt.allocation.reduce((x,y)=>x+y,0)))).join('')}<button class="primary" id="apply">Apply recommended strategy →</button></section>`}</div><p class="note">Up to 1,001 grid allocations and the current feasible mix. Recommendations use the same demand and cost model as your simulator.</p>`;
+}
+function recommendations(r){
+ const i=r.ch.indexOf(Math.max(...r.ch)),inc=calc({...s,budget:s.budget*1.1}).profit-r.profit;
+ return [['Financial outlook',`Estimated monthly sales of ${num(r.units)} units generate ${money(r.revenue)} revenue and ${money(r.profit)} operating profit.`],['Pricing',r.price<=s.cost?'Each sale contributes zero or less. Compare a higher realized price with a lower unit cost.':`Unit contribution is ${money(r.price-s.cost)}. ${s.discount>=25?'Test a smaller discount to protect margin.':(r.price-s.cost)/r.price<.15?'A narrow unit margin leaves little room for discounts.':'Compare a premium-price scenario before expanding reach.'}`],['Advertising',r.marketing?`${channels[i]} has the largest modeled response. Increasing the budget 10% changes monthly profit by ${money(inc)}. ${inc<0?'Marginal returns are weakening. Test reallocating the existing budget.':'Compare this increase with a channel reallocation.'}`:'All channels have zero spend. Test a small campaign against the organic baseline.'],['Channel balance',Math.max(...r.spend)>r.marketing*.65?'Spend is concentrated in one channel. Test a more balanced allocation.':'Compare the current mix with the optimizer under identical budget limits.'],['Product and distribution',`Test a ten-point quality increase with price fixed. At the current distribution settings, market access multiplies baseline demand by ${r.df.toFixed(2)}×.`],['Next experiment',r.profit<0?'Save the current loss-making scenario. Change one cost or price assumption and compare the profit difference.':'Save this scenario as your control. Change one marketing lever and compare incremental contribution.']];
+}
+function reportSections(r){
+ const b=bestMix(s,limits),norm=s.allocation.reduce((x,y)=>x+y,0);
+ return [['Business profile',[['Business',s.name],['Product',s.product],['Industry',industryName(s)],['Target',s.segment+' · '+s.market],['Distribution channels',s.route],['Baseline monthly demand',num(s.base)],['Fixed costs',money(s.fixed)],['Unit cost',money(s.cost)]]],
+ ['Marketing decisions',[['Price and discount',money(s.price)+' · '+s.discount+'%'],['Quality / packaging',s.quality+' / '+s.packaging],['Variety / positioning / differentiation / value',[s.variety,s.positioning,s.differentiation,s.value].join(' / ')],['Distribution index / online share',s.distribution+'% / '+s.online+'%'],['Retail outlets',s.outlets],['Availability / coverage / efficiency',[s.availability,s.coverage,s.efficiency].join('% / ')+'%'],['Pricing strategy / offer',s.pricing+' / '+s.offer],['Product improvement plan',s.improvements||'None entered']]],
+ ['Channel allocation',channels.map((c,j)=>[c,money(r.spend[j])+' · '+pct(norm?s.allocation[j]/norm:0)])],['Monthly performance',[['Units sold',num(r.units)],['Revenue',money(r.revenue)],['Variable costs',money(r.variable)],['Contribution',money(r.contribution)],['Marketing',money(r.marketing)],['Operating profit',money(r.profit)],['Operating margin',pct(r.margin)],['Marketing ROI',pct(r.roi)],['Incremental contribution',money(r.increment)]]],
+ ['Scenario comparison',saved.length?saved.map(x=>[x.name, industryName(x.state)+' · profit '+money(calc(x.state).profit)]):[['Saved scenarios','None yet']]],
+ ['Optimization',b?[['Recommended profit',money(b.result.profit)],['Change from current mix',money(b.result.profit-r.profit)],...channels.map((c,i)=>[c,money(b.result.spend[i])])]:[['Channel limits','No feasible allocation']]],
+ ['Strategy recommendations',recommendations(r)],['Assumptions',[['Model','Synthetic monthly inputs. Demand uses price, product, distribution and diminishing channel response. Estimates are illustrative.'],['Capacity',s.capacity+'× baseline volume'],['ROI baseline','Same business and marketing decisions with advertising set to zero.']]]];
+}
+function reportText(){return ['MixPilot AI | Marketing strategy report','Created by Prem Kakulte · '+new Date().toLocaleDateString(),...reportSections(calc(s)).map(([h,rows])=>'\n'+h+'\n'+rows.map(([k,v])=>k+': '+v).join('\n'))].join('\n')}
+function downloadFile(name,body,type){const url=URL.createObjectURL(new Blob([body],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();announce('✓ Download started');setTimeout(()=>URL.revokeObjectURL(url),1200)}
+function reportPage(r){return `<div class="eyebrow">Reports</div><h2>Strategy report.</h2><div class="card" id="report"><div class="eyebrow">MixPilot AI · Created by Prem Kakulte</div><h2>${esc(s.name)}</h2><small>Monthly projection · ${new Date().toLocaleDateString()}</small>${reportSections(r).map(([h,rows])=>`<h3>${esc(h)}</h3>${rows.map(([k,v])=>line(esc(k),esc(v))).join('')}`).join('')}</div><div class="actions"><button class="primary" id="download">Download text</button><button id="copy">Copy report</button><button id="csv">Export CSV</button><button id="print">Print / Save PDF</button><button data-go="2">Refine strategy</button></div>`}
+function labPage(r){
+ const same=x=>industryName(x).toLowerCase()===industryName(s).toLowerCase()&&['industry','name','product','base','cost','fixed','elasticity','responsiveness','sensitivity','capacity','baseCompetitor','baseOutlets'].every(k=>x[k]===s[k]);
+ const items=[{name:'Current strategy',state:s},...saved],eligible=items.filter(x=>same(x.state)),best=eligible.reduce((a,b)=>calc(b.state).profit>calc(a.state).profit?b:a);
+ return `<div class="eyebrow">Scenario laboratory</div><h2>Compare your strategies.</h2><p>Save a control, then test a change against it.</p><div class="card"><label for="scenarioName">Scenario name</label><input id="scenarioName" maxlength="100" value="Strategy ${saved.length+1}"><div class="actions"><button class="primary" id="save">Save current strategy</button></div><h3 style="margin-top:20px">Add a preset comparison</h3><div class="switches">${Object.keys(presets).map(k=>`<button data-preset="${k}">${k}</button>`).join('')}</div></div><div class="card scroll"><h3>Highest comparable profit · ${esc(best.name)}</h3>${eligible.length<items.length?'<p>Some strategies use different business baselines and are excluded from the ranking.</p>':''}<table><thead><tr>${['Scenario','Units','Revenue','Marketing','Contribution','Profit','Margin','ROI','Profit Δ vs current','Actions'].map(k=>'<th>'+k+'</th>').join('')}</tr></thead><tbody>${items.map((x,j)=>{const a=calc(x.state),d=a.profit-r.profit;return '<tr>'+[esc(x.name)+(same(x.state)?'':' • different baseline'),num(a.units),money(a.revenue),money(a.marketing),money(a.contribution),money(a.profit),pct(a.margin),pct(a.roi),same(x.state)?money(d)+' / '+pct(r.profit?d/Math.abs(r.profit):null):'—',j?`<button data-load="${j-1}">Load</button> <button data-duplicate="${j-1}">Duplicate</button> <button data-update="${j-1}">Replace with current</button> <button data-delete="${j-1}">Delete</button>`:'—'].map(v=>'<td>'+v+'</td>').join('')+'</tr>'}).join('')}</tbody></table></div><p class="note">Named scenarios are saved in this browser. Load a strategy to edit it in the simulator.</p>`;
+}
+const toolIcons=[
+ '<path d="M3 6h18M3 12h18M3 18h18"/><path stroke-width="4" d="M8 3v6m8 0v6m-6 0v6"/>',
+ '<path d="M3 20h18M5 16l5-6 4 2 6-8"/><circle cx="10" cy="10" r="1.5"/>',
+ '<path d="M3 19h4v-6H3zm7 0h4V5h-4zm7 0h4V9h-4z"/>'];
+function homePage(){
+ const modules=[['Marketing simulator','Adjust the four Ps and watch your margins change.',1],['Scenario lab','Compare the cost and payoff of competing strategies.',4],['Budget optimizer','Find a channel mix that improves modeled profit.',5]];
+ return `<section class="hero"><div><div class="eyebrow">Introducing MixPilot AI by Prem Kakulte</div><h1>Great decisions.<br><em>Greater impact.</em></h1><p>Test a price, shift your ad budget and see what happens to demand and profit before you spend a rupee.</p><div class="actions"><button class="primary" data-go="1">Start simulation ↗</button><button data-go="3">Explore demo →</button></div></div><div class="instrument"><div class="word-stage" role="img" aria-label="Interactive MixPilot AI vector wordmark"><strong class="fallback">MIXPILOT AI</strong><canvas id="vectorCanvas" aria-hidden="true"></canvas><span class="coordinates"></span><span class="coordinates"></span><span class="coordinates"></span></div><div class="caption mono"><span>Simulate. Analyze. Optimize.</span><button id="wordmarkToggle" hidden>Pause motion</button></div></div></section>
+ <section class="band" id="workspace"><div class="actions shortcuts"><a class="linkbtn" href="#industries">Industries</a><a class="linkbtn" href="#method">Method</a><a class="linkbtn" href="#about">About</a></div><div class="eyebrow">Strategy workspace</div><div class="bandhead"><h2>Your decision toolkit.</h2><p>Choose from 13 industry presets or name your own with Others. Monthly results are in INR.</p></div><div class="toolgrid">${modules.map(([title,desc,n],i)=>`<button class="tool" data-go="${n}"><span class="mini" aria-hidden="true"><i></i><i></i><i></i></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">${toolIcons[i]}</svg><span>${title}<small>${desc}</small></span></button>`).join('')}</div></section>
+ <section class="band" id="industries"><div class="bandhead"><div><div class="eyebrow">Industry models</div><h2>Choose your starting point.</h2></div><p>Each industry starts with its own price, costs, demand and advertising response. Adjust the assumptions to match your business.</p></div>${industryCards()}</section>
+ <section class="band" id="method"><div class="eyebrow">How it works</div><h2>Simulate. Analyze. Optimize.</h2><div class="split"><div class="card"><h3>Build your marketing mix</h3><p>Define your business, then vary product appeal, pricing, distribution and promotion. Compare the resulting profit to a second strategy using the same baseline.</p><button data-go="2">Try the four Ps →</button></div><div class="card"><h3>Understand the result</h3><p>Trace your margin in Analytics, compare channel allocations and use the rule-based advisor to choose your next experiment.</p><button data-go="6">Open strategy advisor →</button></div></div></section>
+ <section class="band" id="about"><div class="split"><div><div class="eyebrow">About MixPilot AI</div><h2>Created by Prem Kakulte.</h2><p>An independent project connecting marketing theory with practical business decisions for students, founders and managers.</p><div class="actions"><button data-auth="signup">Create account</button><button data-auth="login">Sign in</button><button data-go="1">Continue as guest</button></div></div><div>${[['Where do the numbers come from?','Industry presets are illustrative. Estimates come from a deterministic demand model with price elasticity, capacity limits and diminishing advertising returns.'],['Where are my scenarios saved?','Named strategies stay in this browser when local storage is available. Demo profiles and their reports last for this session.'],['Contact, terms and privacy','Contact and legal details are planned for launch. This offline demo sends no business inputs or account credentials to a server.']].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div></div></section>`;
+}
+function industryCards(){return '<div class="categories">'+Object.keys(industries).map((k,j)=>`<button class="category" data-industry="${esc(k)}"><span class="mono">${String(j+1).padStart(2,'0')}</span> ${esc(k)}<small>↗</small></button>`).join('')+'</div>'}
+// Originkit Vector Wordmark, adapted for MixPilot AI.
+function startWordmark(host, canvas, button) {
+    const MAX_DPR = 2;
+    const REF_WIDTH = 1200;
+    const MAX_TEX = 4096;
+    const HANDLES = 3;
+    const CELL_ASPECT = 0.6;
+    const DRIFT_X = 0.08;
+    const DRIFT_Y = 0.04;
+    const DRIFT_RATE = 1.3;
+    const DRIFT_RATE_Y = 1.3 * 1.3;
+    const SWEEP_RATE = 0.5;
+    const SWEEP_BAND = 0.28;
+    const RESNAP = 0.2;
+    const DAMP_REF = 20;
+    const SPEED_REF = 50;
+    const LABEL_MAX = 0.6;
+    const DOT_DIAMETER = 4 / 440;
+    const DOT_PITCH = 12 / 440;
+    const clamp = (x, a, b)=>x < a ? a : x > b ? b : x;
+    const fract = (x)=>x - Math.floor(x);
+    function parseColor(input, fallback) {
+        if (!input) return fallback;
+        let s = String(input).trim();
+        if (s.slice(0, 4).toLowerCase() === "var(") {
+            const comma = s.indexOf(",");
+            const close = s.lastIndexOf(")");
+            if (comma < 0 || close < comma) return fallback;
+            s = s.slice(comma + 1, close).trim();
+        }
+        if (s[0] === "#") {
+            let h = s.slice(1);
+            if (h.length === 3 || h.length === 4) {
+                let x = "";
+                for (const c of h)x += c + c;
+                h = x;
+            }
+            if (h.length === 6) h += "ff";
+            if (h.length !== 8 || /[^0-9a-f]/i.test(h)) return fallback;
+            return [
+                parseInt(h.slice(0, 2), 16) / 255,
+                parseInt(h.slice(2, 4), 16) / 255,
+                parseInt(h.slice(4, 6), 16) / 255,
+                parseInt(h.slice(6, 8), 16) / 255
+            ];
+        }
+        const m = s.match(/^(rgba?|hsla?)\(([^)]*)\)$/i);
+        if (!m) return fallback;
+        const parts = m[2].split(/[\s,/]+/).filter((p)=>p.length > 0);
+        if (parts.length < 3) return fallback;
+        const num = (t, scale)=>{
+            const v = parseFloat(t);
+            if (!Number.isFinite(v)) return 0;
+            return t.indexOf("%") >= 0 ? v / 100 * scale : v;
+        };
+        const alpha = parts.length > 3 ? clamp(num(parts[3], 1), 0, 1) : 1;
+        if (m[1].toLowerCase().slice(0, 3) === "rgb") {
+            return [
+                clamp(num(parts[0], 255) / 255, 0, 1),
+                clamp(num(parts[1], 255) / 255, 0, 1),
+                clamp(num(parts[2], 255) / 255, 0, 1),
+                alpha
+            ];
+        }
+        const hh = fract(parseFloat(parts[0]) / 360);
+        const sat = clamp(num(parts[1], 1), 0, 1);
+        const li = clamp(num(parts[2], 1), 0, 1);
+        const q = li < 0.5 ? li * (1 + sat) : li + sat - li * sat;
+        const p = 2 * li - q;
+        const chan = (t)=>{
+            let u = fract(t);
+            if (u < 1 / 6) return p + (q - p) * 6 * u;
+            if (u < 1 / 2) return q;
+            if (u < 2 / 3) return p + (q - p) * (2 / 3 - u) * 6;
+            return p;
+        };
+        return [
+            chan(hh + 1 / 3),
+            chan(hh),
+            chan(hh - 1 / 3),
+            alpha
+        ];
+    }
+    const VERT = `
+attribute vec2 aPos;
+varying vec2 vUv;
+void main() {
+    vUv = aPos * 0.5 + 0.5;
+    gl_Position = vec4(aPos, 0.0, 1.0);
+}`;
+    const FRAG = `
+precision highp float;
+
+uniform sampler2D uMap;
+uniform vec2 uRes;      // host box, css px
+uniform vec2 uAtlas;    // drawn wordmark size, css px
+uniform vec2 uPtr;      // eased pointer, screen uv
+uniform float uReach;   // reveal radius, as a fraction of the host width
+uniform vec3 uText;
+uniform vec3 uShade;
+uniform vec4 uAccent;   // rig colour; its alpha IS the rig intensity
+uniform vec2 uV0;
+uniform vec2 uV1;
+uniform vec2 uV2;
+uniform float uHalf;    // handle half-side, in y-normalised units
+
+varying vec2 vUv;
+
+float hash(vec2 p) {
+    return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453);
+}
+
+vec2 blurRG(vec2 uv, float e) {
+    vec4 sum = vec4(0.0);
+    for (int i = 0; i < 6; i++) {
+        float fi = float(i);
+        float th = radians(fi / 6.0 * 360.0);
+        vec2 dir = vec2(cos(th), sin(th));
+        vec2 off = dir * (hash(vec2(fi, uv.x + uv.y)) + e);
+        sum += texture2D(uMap, uv + off * e);
+    }
+    return (sum / 6.0).rg;
+}
+
+vec2 segment(vec2 p, vec2 a, vec2 b) {
+    vec2 ab = b - a;
+    vec2 ap = p - a;
+    float t = clamp(dot(ap, ab) / max(dot(ab, ab), 1e-8), 0.0, 1.0);
+    return vec2(length(ap - ab * t), t);
+}
+
+float stroke(float d, float lw, float px) {
+    return 1.0 - smoothstep(lw, lw + px, d);
+}
+
+float dashedLine(vec2 p, vec2 a, vec2 b, float lw, float px) {
+    vec2 s = segment(p, a, b);
+    float dash = step(0.5, fract(s.y * length(b - a) * 100.0));
+    return stroke(s.x, lw, px) * dash;
+}
+
+float boxEdge(vec2 p, vec2 c, float h, float lw, float px) {
+    vec2 q = abs(p - c) - vec2(h);
+    float d = length(max(q, 0.0)) + min(max(q.x, q.y), 0.0);
+    return stroke(abs(d), lw, px);
+}
+
+void main() {
+    float aspect = uRes.x / uRes.y;
+
+    vec2 E = (vUv * uRes - (uRes - uAtlas) * 0.5) / uAtlas;
+    float inside = step(0.0, E.x) * step(E.x, 1.0) * step(0.0, E.y) * step(E.y, 1.0);
+    vec2 safeUv = clamp(E, 0.0, 1.0);
+
+    float b = clamp(1.0 - E.y * 3.5, 0.0, 1.0) * 0.008;
+    vec2 soft = blurRG(safeUv, b);
+    vec2 sharp = blurRG(safeUv, b * 0.1);
+
+    float d = length((vUv - uPtr) / vec2(1.0, aspect));
+    float k = 1.0 - pow(smoothstep(0.0, max(uReach, 1e-4), d), 3.0);
+
+    float mask = mix(soft.r, sharp.g, k) * inside;
+    vec3 fill = mix(uShade, uText, smoothstep(0.0, 1.0, E.y));
+
+    vec2 P = vec2(vUv.x * aspect, vUv.y);
+    float px = 1.0 / uRes.y;
+    float lw = px * 0.2;
+    float lines = max(
+        max(dashedLine(P, uV0, uV1, lw, px), dashedLine(P, uV1, uV2, lw, px)),
+        dashedLine(P, uV2, uV0, lw, px)
+    );
+    float boxes = max(
+        max(boxEdge(P, uV0, uHalf, lw, px), boxEdge(P, uV1, uHalf, lw, px)),
+        boxEdge(P, uV2, uHalf, lw, px)
+    );
+    float A = max(lines, boxes) * uAccent.a * (1.0 - vUv.y);
+
+    vec4 card = vec4(fill * mask, mask);
+    vec4 comp = vec4(uAccent.rgb * A, A) + card * (1.0 - A);
+
+    gl_FragColor = comp * pow(clamp(E.y, 0.0, 1.0), 0.7);
+}`;
+    function compile(gl, vs, fs) {
+        const make = (type, src)=>{
+            const sh = gl.createShader(type);
+            gl.shaderSource(sh, src);
+            gl.compileShader(sh);
+            return sh;
+        };
+        const p = gl.createProgram();
+        gl.attachShader(p, make(gl.VERTEX_SHADER, vs));
+        gl.attachShader(p, make(gl.FRAGMENT_SHADER, fs));
+        gl.bindAttribLocation(p, 0, "aPos");
+        gl.linkProgram(p);
+        if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error('Wordmark shaders unavailable');
+        return p;
+    }
+    function fontString(f, px) {
+        return `${f.style} ${f.weight} ${px}px ${f.family}`;
+    }
+    function buildAtlas(text, f, drawFontPx, dpr) {
+        const probe = document.createElement("canvas").getContext("2d");
+        if (!probe) return null;
+        const setFont = (ctx, px)=>{
+            ctx.font = fontString(f, px);
+            try {
+                if ("letterSpacing" in ctx) {
+                    ;
+                    ctx.letterSpacing = f.letterSpacing;
+                }
+            } catch (e) {}
+        };
+        const measure = (px)=>{
+            setFont(probe, px);
+            const m = probe.measureText(text);
+            const asc = m.actualBoundingBoxAscent || px * 0.8;
+            const desc = m.actualBoundingBoxDescent || px * 0.22;
+            return {
+                w: Math.max(1, m.width),
+                asc,
+                desc
+            };
+        };
+        let fpx = Math.max(8, drawFontPx * dpr);
+        let m = measure(fpx);
+        let pad = fpx * 0.12;
+        const over = Math.max((m.w + pad * 2) / MAX_TEX, (m.asc + m.desc + pad * 2) / MAX_TEX);
+        if (over > 1) {
+            fpx = Math.max(8, fpx / over);
+            m = measure(fpx);
+            pad = fpx * 0.12;
+        }
+        const w = Math.max(1, Math.ceil(m.w + pad * 2));
+        const h = Math.max(1, Math.ceil(m.asc + m.desc + pad * 2));
+        const canvas = document.createElement("canvas");
+        canvas.width = w;
+        canvas.height = h;
+        const ctx = canvas.getContext("2d");
+        if (!ctx) return null;
+        ctx.fillStyle = "#000000";
+        ctx.fillRect(0, 0, w, h);
+        setFont(ctx, fpx);
+        ctx.textBaseline = "alphabetic";
+        ctx.textAlign = "left";
+        ctx.globalCompositeOperation = "lighter";
+        ctx.fillStyle = "#ff0000";
+        ctx.fillText(text, pad, pad + m.asc);
+        const block = m.asc + m.desc;
+        ctx.strokeStyle = "#00ff00";
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+        ctx.lineWidth = Math.max(1, block * DOT_DIAMETER);
+        ctx.setLineDash([
+            0,
+            Math.max(2, block * DOT_PITCH)
+        ]);
+        ctx.strokeText(text, pad, pad + m.asc);
+        const cssPerPx = drawFontPx / fpx;
+        return {
+            canvas,
+            cssW: w * cssPerPx,
+            cssH: h * cssPerPx
+        };
+    }
+    const labelRefs = {
+        current: Array.from(host.querySelectorAll('.coordinates'))
+    };
+    const live = {
+        current: {
+            text: 'MIXPILOT AI',
+            fontSpec: {
+                family: 'Arial, sans-serif',
+                weight: '800',
+                style: 'normal',
+                size: 191,
+                letterSpacing: '-0.04em'
+            },
+            textColor: '#f5fcff',
+            shade: '#7b61ff',
+            accentRGBA: parseColor('#87ebff', [
+                .8,
+                .25,
+                .1,
+                1
+            ]),
+            reach: 100,
+            speed: 50,
+            damping: 60,
+            hg: {
+                size: 109,
+                labels: true,
+                spread: 27
+            }
+        }
+    };
+    const attrs = {
+        alpha: true,
+        antialias: false,
+        depth: false,
+        stencil: false,
+        premultipliedAlpha: true,
+        powerPreference: "high-performance"
+    };
+    const gl = canvas.getContext("webgl2", attrs) || canvas.getContext("webgl", attrs);
+    if (!gl) return null;
+    const isGL2 = typeof WebGL2RenderingContext !== "undefined" && gl instanceof WebGL2RenderingContext;
+    const prog = compile(gl, VERT, FRAG);
+    const U = {
+        map: gl.getUniformLocation(prog, "uMap"),
+        res: gl.getUniformLocation(prog, "uRes"),
+        atlas: gl.getUniformLocation(prog, "uAtlas"),
+        ptr: gl.getUniformLocation(prog, "uPtr"),
+        reach: gl.getUniformLocation(prog, "uReach"),
+        text: gl.getUniformLocation(prog, "uText"),
+        shade: gl.getUniformLocation(prog, "uShade"),
+        accent: gl.getUniformLocation(prog, "uAccent"),
+        v0: gl.getUniformLocation(prog, "uV0"),
+        v1: gl.getUniformLocation(prog, "uV1"),
+        v2: gl.getUniformLocation(prog, "uV2"),
+        half: gl.getUniformLocation(prog, "uHalf")
+    };
+    const quad = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, quad);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1
+    ]), gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0);
+    gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+    gl.disable(gl.BLEND);
+    const tex = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([
+        0,
+        0,
+        0,
+        255
+    ]));
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    let alive = true;
+    let boxW = Math.max(1, host.offsetWidth);
+    let boxH = Math.max(1, host.offsetHeight);
+    let boxDirty = true;
+    let dpr = 1;
+    let bufW = 0;
+    let bufH = 0;
+    let atlasRatioW = 1;
+    let atlasRatioH = 1;
+    let atlasKey = "";
+    function drawFontPx() {
+        return live.current.fontSpec.size * (boxW / REF_WIDTH);
+    }
+    function resize() {
+        boxW = Math.max(1, host.offsetWidth);
+        boxH = Math.max(1, host.offsetHeight);
+        live.current.hg.size = Math.min(109, boxW * 0.16);
+        live.current.reach = boxW * 0.24;
+        dpr = Math.min(MAX_DPR, window.devicePixelRatio || 1);
+        const w = Math.max(1, Math.round(boxW * dpr));
+        const h = Math.max(1, Math.round(boxH * dpr));
+        if (w === bufW && h === bufH) return;
+        bufW = w;
+        bufH = h;
+        canvas.width = w;
+        canvas.height = h;
+    }
+    function rebuildAtlas() {
+        const L = live.current;
+        const f = L.fontSpec;
+        const px = Math.max(8, drawFontPx());
+        const atlas = buildAtlas(L.text || " ", f, px, dpr);
+        if (!atlas) return;
+        atlasRatioW = Math.max(1e-4, atlas.cssW / px);
+        atlasRatioH = Math.max(1e-4, atlas.cssH / px);
+        if (typeof document !== "undefined" && document.fonts) {
+            try {
+                const probe = fontString(f, 64);
+                if (!document.fonts.check(probe)) {
+                    const again = ()=>{
+                        if (alive) atlasKey = "";
+                    };
+                    document.fonts.load(probe, L.text).then(again, again);
+                }
+            } catch (e) {}
+        }
+        gl.bindTexture(gl.TEXTURE_2D, tex);
+        gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, atlas.canvas);
+        gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false);
+        const cw = atlas.canvas.width;
+        const ch = atlas.canvas.height;
+        const pot = (cw & cw - 1) === 0 && (ch & ch - 1) === 0;
+        if (isGL2 || pot) {
+            gl.generateMipmap(gl.TEXTURE_2D);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
+        } else {
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+        }
+    }
+    const target = {
+        x: 0.12,
+        y: 0.5
+    };
+    const eased = {
+        x: 0.12,
+        y: 0.5
+    };
+    const cells = [];
+    const verts = [];
+    for(let i = 0; i < HANDLES; i += 1){
+        cells.push({
+            x: 0.12,
+            y: 0.5
+        });
+        verts.push({
+            x: 0.12,
+            y: 0.5
+        });
+    }
+    let hasPointer = false;
+    let sweepClock = RESNAP;
+    let driftT = 0;
+    function snap(x, y, cw, ch) {
+        const cx = Math.floor(x / cw);
+        const cy = Math.floor(y / ch);
+        const found = [];
+        for(let i = -1; i <= 1; i += 1){
+            for(let j = -1; j <= 1; j += 1){
+                const px = (cx + i + 0.5) * cw;
+                const py = (cy + j + 0.5) * ch;
+                found.push({
+                    x: px,
+                    y: py,
+                    d: Math.hypot(px - x, py - y)
+                });
+            }
+        }
+        found.sort((a, b)=>a.d - b.d);
+        for(let i = 0; i < HANDLES; i += 1){
+            cells[i].x = found[i + 1].x;
+            cells[i].y = found[i + 1].y;
+        }
+    }
+    const onMove = (e)=>{
+        hasPointer = true;
+        const r = host.getBoundingClientRect();
+        if (r.width <= 0 || r.height <= 0) return;
+        target.x = (e.clientX - r.left) / r.width;
+        target.y = 1 - (e.clientY - r.top) / r.height;
+    };
+    const resetPointer = ()=>{
+        hasPointer = false;
+        sweepClock = RESNAP;
+    };
+    host.addEventListener("pointermove", onMove);
+    host.addEventListener("pointerdown", onMove);
+    host.addEventListener("pointerleave", resetPointer);
+    host.addEventListener("pointercancel", resetPointer);
+    let raf = 0;
+    let last = 0;
+    let running = true, visible = true;
+    const reveal = ()=>host.classList.add('painted');
+    function sync() {
+        const L = live.current;
+        if (boxDirty) {
+            boxDirty = false;
+            resize();
+        }
+        const f = L.fontSpec;
+        const key = [
+            L.text,
+            f.family,
+            f.weight,
+            f.style,
+            f.letterSpacing,
+            dpr,
+            Math.ceil(Math.max(8, drawFontPx()) / 64)
+        ].join("|");
+        if (key !== atlasKey) {
+            atlasKey = key;
+            rebuildAtlas();
+        }
+    }
+    function step(dt) {
+        const L = live.current;
+        const rate = Math.max(0, L.speed) / SPEED_REF;
+        const cw = Math.max(0.01, L.hg.spread / 100);
+        const ch = cw * CELL_ASPECT;
+        const aspect = boxW / boxH;
+        if (!hasPointer) {
+            const band = atlasRatioH * Math.max(8, drawFontPx()) / boxH;
+            target.x += dt * SWEEP_RATE * rate;
+            target.y = (1 - band) / 2 + SWEEP_BAND * band;
+            if (target.x > 1.5) {
+                target.x = -0.5;
+                eased.x = -0.5;
+            }
+            sweepClock += dt;
+            if (sweepClock >= RESNAP) {
+                sweepClock = 0;
+                snap(target.x * aspect, target.y, cw, ch);
+            }
+        } else {
+            snap(target.x * aspect, target.y, cw, ch);
+        }
+        const damp = clamp(L.damping / 100 * DAMP_REF * dt, 0, 1);
+        eased.x += (target.x - eased.x) * damp;
+        eased.y += (target.y - eased.y) * damp;
+        driftT += dt * rate;
+        for(let i = 0; i < HANDLES; i += 1){
+            const c = cells[i];
+            const sx = Math.round(c.x / cw - 0.5);
+            const sy = Math.round(c.y / ch - 0.5);
+            const h1 = fract(Math.sin(sx * 127.1 + sy * 311.7) * 43758.5453);
+            const h2 = fract(Math.sin(sx * 269.5 + sy * 183.3) * 43758.5453);
+            verts[i].x = c.x + DRIFT_X * cw * Math.sin(driftT * DRIFT_RATE + h1 * Math.PI * 2);
+            verts[i].y = c.y + DRIFT_Y * ch * Math.sin(driftT * DRIFT_RATE_Y + h2 * Math.PI * 2);
+        }
+    }
+    function writeLabels() {
+        const L = live.current;
+        const aspect = boxW / boxH;
+        const half = L.hg.size / 2;
+        for(let i = 0; i < HANDLES; i += 1){
+            const el = labelRefs.current[i];
+            if (!el) continue;
+            const bx = verts[i].x / aspect;
+            const by = verts[i].y;
+            const gx = Math.round(clamp(bx * 100, 0, 100));
+            const gy = Math.round(clamp(by * 100, 0, 100));
+            el.style.transform = `translate(${bx * boxW - half}px, ${(1 - by) * boxH - half}px)`;
+            el.style.opacity = String(LABEL_MAX);
+            el.textContent = `${gx}, ${gy}`;
+        }
+    }
+    function draw() {
+        const L = live.current;
+        const tc = parseColor(L.textColor, [
+            0.859,
+            0.918,
+            0.992,
+            1
+        ]);
+        const sc = parseColor(L.shade, [
+            0.035,
+            0.063,
+            0.102,
+            1
+        ]);
+        const ac = L.accentRGBA;
+        gl.viewport(0, 0, bufW, bufH);
+        gl.useProgram(prog);
+        gl.uniform1i(U.map, 0);
+        gl.activeTexture(gl.TEXTURE0);
+        gl.bindTexture(gl.TEXTURE_2D, tex);
+        gl.uniform2f(U.res, boxW, boxH);
+        const px = Math.max(8, drawFontPx());
+        gl.uniform2f(U.atlas, atlasRatioW * px, atlasRatioH * px);
+        gl.uniform2f(U.ptr, eased.x, eased.y);
+        gl.uniform1f(U.reach, Math.max(1, L.reach) / boxW);
+        gl.uniform3f(U.text, tc[0], tc[1], tc[2]);
+        gl.uniform3f(U.shade, sc[0], sc[1], sc[2]);
+        gl.uniform4f(U.accent, ac[0], ac[1], ac[2], ac[3]);
+        gl.uniform2f(U.v0, verts[0].x, verts[0].y);
+        gl.uniform2f(U.v1, verts[1].x, verts[1].y);
+        gl.uniform2f(U.v2, verts[2].x, verts[2].y);
+        gl.uniform1f(U.half, L.hg.size / 2 / boxH);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    }
+    const frame = (now)=>{
+        const dt = last ? Math.min(0.1, (now - last) / 1000) : 0;
+        last = now;
+        sync();
+        step(dt);
+        writeLabels();
+        draw();
+        if (!host.classList.contains('painted')) reveal();
+        raf = requestAnimationFrame(frame);
+    };
+    const gate = ()=>{
+        if (running && visible && !document.hidden) {
+            if (!raf) {
+                last = 0;
+                raf = requestAnimationFrame(frame);
+            }
+        } else if (raf) {
+            cancelAnimationFrame(raf);
+            raf = 0;
+        }
+    };
+    const ro = new ResizeObserver(()=>{
+        boxDirty = true;
+    });
+    ro.observe(host);
+    document.addEventListener("visibilitychange", gate);
+    if (typeof document !== "undefined" && document.fonts) {
+        document.fonts.ready.then(()=>{
+            if (alive) atlasKey = "";
+        }, ()=>{});
+    }
+    const visibility = new IntersectionObserver(([entry])=>{
+        visible = entry.isIntersecting;
+        gate();
+    });
+    visibility.observe(host);
+    button.hidden = false;
+    button.onclick = ()=>{
+        running = !running;
+        button.textContent = running ? 'Pause motion' : 'Resume motion';
+        gate();
+    };
+    gate();
+    return ()=>{
+        alive = false;
+        running = false;
+        if (raf) cancelAnimationFrame(raf);
+        ro.disconnect();
+        visibility.disconnect();
+        button.onclick = null;
+        button.hidden = true;
+        host.classList.remove('painted');
+        host.removeEventListener('pointerdown', onMove);
+        host.removeEventListener('pointerleave', resetPointer);
+        host.removeEventListener('pointercancel', resetPointer);
+        gl.deleteTexture(tex);
+        gl.deleteBuffer(quad);
+        gl.deleteProgram(prog);
+        host.removeEventListener("pointermove", onMove);
+        document.removeEventListener("visibilitychange", gate);
+    };
+}
+
+let disposeWordmark;
+function mountMotion(){
+ disposeWordmark?.();
+ disposeWordmark=null;
+ const host=document.querySelector?.('.word-stage');
+ if(!host||reduce.matches||document.querySelector?.('#intro'))return;
+ const canvas=$('vectorCanvas'),button=$('wordmarkToggle');
+ try{
+   disposeWordmark=startWordmark(host,canvas,button);
+ }catch{
+   host.classList.remove('painted');
+   button.hidden=true;
+ }
+}
+const palette=['#2fd3f2','#927bff','#f2a6df','#698dff','#7ee9c1'];
+const formats={units:num,roi:pct,margin:pct,revenue:money,profit:money,marketing:money};
+const labels={revenue:'Revenue',profit:'Operating profit',units:'Sales volume'};
+let series='revenue', chartFrame=0, displayPoints=[], liveFrame=0, shown={}, runPending=false;
+const icons=[
+ 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+ 'M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 10h6',
+ 'M4 6h16M4 12h16M4 18h16M8 4v4m8 2v4M9 16v4',
+ 'M4 20V9m6 11V4m6 16v-7m5 7H2',
+ 'M3 5h8v14H3zM14 5h7v14h-7z',
+ 'M3 17l6-6 4 4 8-10m-7 0h7v7',
+ 'M12 2l2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6z',
+ 'M5 3h10l4 4v14H5zM9 11h6M9 15h6'
+];
+function icon(i){return '<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="'+icons[i]+'"/></svg>'}
+function navigation(){
+ const names=['Dashboard','Business','Simulator','Analytics','Scenarios','Optimize','Advisor','Reports'];
+ const nav=$('nav');
+ if(!nav.querySelector?.('button'))nav.innerHTML=names.map((name,i)=>`<button data-go="${i}" title="${name}" aria-label="${name}">${icon(i)}<span>${name}</span></button>`).join('');
+ nav.querySelectorAll?.('button').forEach((b,i)=>{b.classList.toggle('active',i===page);b.setAttribute('aria-current',i===page?'page':'false')});
+ const current=nav.querySelector?.('.active');
+ if(current&&nav.scrollWidth>nav.clientWidth)nav.scrollTo({left:current.offsetLeft-(nav.clientWidth-current.offsetWidth)/2,behavior:reduce.matches?'instant':'smooth'});
+}
+function dashboard(r){
+ return `<div class="heading" id="overview" tabindex="-1"><div><h2>Marketing overview</h2><p>${esc(s.name)} · ${esc(industryName(s))} · Monthly estimates</p></div>
+ <div class="actions"><button data-go="1">${icon(1)} Business setup</button><button data-go="2" class="primary">${icon(2)} Open simulator</button></div></div>
+ ${metrics(r)}${insights(r)}
+ <div class="brief card"><div>${icon(6)} <strong>Strategy advisor</strong><p>${esc(recommendations(r)[2][1])}</p></div><button data-go="6">View briefing ↗</button></div>`;
+}
+function insights(r){
+ const circumference=2*Math.PI*48;
+ let offset=0;
+ const segments=channels.map((name,i)=>{
+   const part=r.marketing?r.spend[i]/r.marketing:0;
+   const circle=`<circle class="slice" data-segment="${i}" cx="60" cy="60" r="48" stroke="${palette[i]}" stroke-dasharray="${part*circumference} ${circumference}" stroke-dashoffset="${-offset}" transform="rotate(-90 60 60)"/>`;
+   offset+=part*circumference;return circle;
+ }).join('');
+ return `<div class="insights">
+ <section class="card plot"><div class="row"><h3>Budget response</h3><select id="series" aria-label="Chart metric">${['revenue','profit','units'].map(k=>`<option value="${k}" ${series===k?'selected':''}>${labels[k]}</option>`).join('')}</select></div>
+ ${saved.length&&page!==2?`<select id="compareCurve" aria-label="Strategy shown in graph"><option value="">Current strategy</option>${saved.map((item,j)=>`<option value="${j+1}">${esc(item.name)} · ${esc(industryName(item.state))}</option>`).join('')}</select>`:''}
+ <div class="row readout" aria-live="off"><strong id="plotValue"></strong><small id="plotBudget"></small></div>
+ <svg id="curve" viewBox="0 0 520 176" preserveAspectRatio="none" role="img" aria-label="Modeled response to monthly advertising spend">
+ <defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="#2fd3f2" stop-opacity=".36"/><stop offset="1" stop-color="#2fd3f2" stop-opacity=".01"/></linearGradient></defs>
+ ${[16,62,108,154].map(y=>`<path d="M8 ${y}H512" stroke="#484760" stroke-dasharray="4 5"/>`).join('')}
+ <path id="area" fill="url(#wash)"/><path id="trend" fill="none" stroke="#63e5ff" stroke-width="3" pathLength="1" vector-effect="non-scaling-stroke"/>
+ <path id="guide" stroke="#a599ff" stroke-dasharray="3 4"/><circle id="marker" r="6" stroke="white" stroke-width="3" fill="#63e5ff"/></svg>
+ <input id="scrub" type="range" min="0" max="20" value="10" aria-label="Inspect budget response"><div class="row"><small>₹0</small><small>Current budget</small><small>2× budget</small></div>
+ <div class="gaugeRow"><svg viewBox="0 0 112 62" aria-hidden="true"><path d="M8 56A48 48 0 0 1 104 56" stroke="#403e58" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M56 8A48 48 0 0 1 104 56" stroke="#7ee9c1" stroke-width="10" fill="none" stroke-linecap="round"/><path id="needle" d="M56 56V16" stroke="#f5fcff" stroke-width="4" stroke-linecap="round"/><circle cx="56" cy="56" r="5" fill="#f5fcff"/></svg><span>Operating margin<br><b id="marginValue">${pct(r.margin)}</b></span><small>Profit as a share of revenue</small></div></section>
+ <section class="card allocation"><div class="row"><h3>Channel mix</h3><button data-go="5" aria-label="Optimize budget">↗</button></div>
+ <div class="wheel"><svg viewBox="0 0 120 120" fill="none" stroke-width="13"><circle cx="60" cy="60" r="48" stroke="#403e58"/>${segments}</svg>
+ <div><small id="wheelLabel">Ad spend</small><strong id="wheelValue">${money(r.marketing)}</strong></div></div>
+ ${channels.map((name,i)=>`<button data-slice="${i}"><i style="background:${palette[i]}"></i>${name}<b>${pct(r.marketing?r.spend[i]/r.marketing:0)}</b></button>`).join('')}</section></div>`;
+}
+function chartState(){
+ const pick=$('compareCurve')?.value;
+ return pick && saved[Number(pick)-1]?saved[Number(pick)-1].state:s;
+}
+function getCurve(){
+ const model=chartState();
+ return Array.from({length:21},(_,j)=>{const budget=model.budget*j/10;const result=calc({...model,budget});return {value:result[series],spend:result.marketing}});
+}
+function drawCurve(morph=false){
+ if(!document.querySelector?.('#curve'))return;
+ cancelAnimationFrame(chartFrame);
+ const data=getCurve(),values=data.map(p=>p.value),min=Math.min(...values),span=Math.max(...values)-min;
+ const next=values.map(v=>span===0?86:154-138*(v-min)/span);
+ const from=morph&&displayPoints.length?displayPoints:next;
+ const inspect=pos=>{
+   const j=Math.max(0,Math.min(20,Math.round(pos))),x=8+25.2*j,y=displayPoints[j];
+   $('guide').setAttribute('d','M'+x+' '+y+'V163');$('marker').setAttribute('cx',x);$('marker').setAttribute('cy',y);
+   $('plotValue').textContent=formats[series](data[j].value);$('plotBudget').textContent=money(data[j].spend)+' spend';
+   $('scrub').value=j;$('scrub').setAttribute('aria-valuetext',$('plotBudget').textContent+' · '+$('plotValue').textContent);
+ };
+ const start=performance.now();
+ function draw(now){
+   const t=reduce.matches||from===next?1:Math.min(1,(now-start)/310);
+   displayPoints=next.map((v,j)=>v+(from[j]-v)*(1-t)**3);
+   let line='M8 '+displayPoints[0];
+   for(let j=1;j<=20;j++){const x=8+j*25.2;line+=' C'+(x-12.6)+' '+displayPoints[j-1]+' '+(x-12.6)+' '+displayPoints[j]+' '+x+' '+displayPoints[j]}
+   $('trend').setAttribute('d',line);$('area').setAttribute('d',line+' L512 165H8Z');inspect(+$('scrub').value);
+   if(t<1)chartFrame=requestAnimationFrame(draw);
+ }
+ draw(start);
+ $('scrub').oninput=e=>inspect(+e.target.value);
+ const svg=$('curve');
+ svg.onpointermove=svg.onpointerdown=e=>{const rect=svg.getBoundingClientRect();inspect(((e.clientX-rect.left)/rect.width*520-8)/25.2)};
+ svg.onpointerleave=()=>inspect(10);
+ if($('compareCurve'))$('compareCurve').onchange=()=>drawCurve(true);
+ $('series').onchange=e=>{series=e.target.value;drawCurve(true)};
+}
+function updateMix(r){
+ if(!document.querySelector?.('#needle'))return;
+ $('needle').style.setProperty('--angle','rotate('+Math.min(90,Math.max(-90,(r.margin||0)*90))+'deg)');$('needle').style.transform='var(--angle)';
+ $('needle').style.opacity=r.margin===null?'0':'1';
+ $('marginValue').textContent=pct(r.margin);
+ $('marginValue').className=r.profit<0?'bad':'good';
+ const reset=()=>{$('wheelLabel').textContent='Ad spend';$('wheelValue').textContent=money(r.marketing)};
+ reset();let offset=0;
+ const slices=document.querySelectorAll('.slice');
+ document.querySelectorAll('[data-slice]').forEach((b,j)=>{
+   const fraction=r.marketing?r.spend[j]/r.marketing:0;
+   const len=2*Math.PI*48*fraction;
+   slices[j].setAttribute('stroke-dasharray',len+' '+(2*Math.PI*48));slices[j].setAttribute('stroke-dashoffset',-offset);offset+=len;
+   b.querySelector('b').textContent=pct(fraction);
+   function show(){slices.forEach((arc,k)=>arc.style.opacity=k===j?1:.3);$('wheelLabel').textContent=channels[j];$('wheelValue').textContent=money(r.spend[j])}
+   function clear(){slices.forEach(arc=>arc.style.opacity=1);reset()}
+   for(const node of [b,slices[j]]){node.onpointerenter=node.onfocus=node.onclick=show;node.onpointerleave=node.onblur=clear}
+ });
+}
+function paintNumbers(r,initial=false){
+ if(!document.querySelectorAll)return;
+ const nodes=document.querySelectorAll('.grid .metric');
+ if(!nodes.length)return;
+ const keys=['revenue','profit','units','roi'],start=performance.now(),from=initial?{}:{...shown};
+ cancelAnimationFrame(liveFrame);
+ function tick(now){
+   const t=reduce.matches?1:Math.min(1,(now-start)/(initial?720:200));
+   nodes.forEach((el,i)=>{const k=keys[i];if(!k)return;const v=r[k];shown[k]=v===null?null:v+((from[k]??0)-v)*(1-t)**3;
+     el.textContent=formats[k](shown[k]);el.classList.toggle('bad',v<0);el.classList.toggle('good',k==='profit'&&v>=0)});
+   if(t<1)liveFrame=requestAnimationFrame(tick);
+ }tick(start);
+}
+function liveUpdate(){
+ const r=calc(s);
+ paintNumbers(r);drawCurve(true);updateMix(r);
+}
+function afterRender(){
+ if(!document.querySelector)return;
+ cancelAnimationFrame(chartFrame);cancelAnimationFrame(liveFrame);
+ document.querySelectorAll('input[type=range]').forEach(colorTrack);
+ drawCurve();const r=calc(s);updateMix(r);paintNumbers(r,true);
+}
+function colorTrack(el){
+ const part=(el.value-el.min)/Math.max(1,el.max-el.min);
+ el.style.setProperty('--fill',part*100+'%');
+}
+
+// A slow ambient wave bends toward the pointer. Its trailing control points
+// relax at different rates, giving the ribbons a soft wake on touch and mouse.
+function welcomeMotion(host){
+ const canvas=$('welcomeWaves'),ctx=canvas.getContext('2d');
+ if(!ctx)return ()=>{};
+ const lead={x:.5,y:.5},trail=Array.from({length:26},()=>({...lead}));
+ let width=0,height=0,frame=0,previous=0,phase=0,lastTouch=-5000;
+ function fit(){
+   width=host.clientWidth;height=host.clientHeight;
+   const d=Math.min(2,window.devicePixelRatio||1);
+   canvas.width=Math.round(width*d);canvas.height=Math.round(height*d);
+   ctx.setTransform(d,0,0,d,0,0);
+ }
+ function move(e){
+   lead.x=e.clientX/Math.max(1,width);
+   lead.y=e.clientY/Math.max(1,height);
+   lastTouch=performance.now();
+ }
+ function paint(now){
+   const step=Math.min(48,Math.max(1,now-previous));previous=now;phase+=step*.00048;
+   if(now-lastTouch>1900){
+     lead.x=.5+.32*Math.sin(phase*.84);
+     lead.y=.5+.31*Math.cos(phase*1.14);
+   }
+   let target=lead;
+   for(const p of trail){
+     const amount=1-Math.exp(-step/52);
+     p.x+=(target.x-p.x)*amount;p.y+=(target.y-p.y)*amount;target=p;
+   }
+   ctx.clearRect(0,0,width,height);
+   const light=ctx.createRadialGradient(trail[2].x*width,trail[2].y*height,0,trail[2].x*width,trail[2].y*height,Math.max(180,width*.29));
+   light.addColorStop(0,'rgba(55,174,255,.36)');light.addColorStop(1,'rgba(47,211,242,0)');
+   ctx.fillStyle=light;ctx.fillRect(0,0,width,height);
+   for(let band=0;band<2;band++){
+     const ink=ctx.createLinearGradient(0,0,width,height);
+     ink.addColorStop(0,band?'#7b61ff70':'#2fd3f280');
+     ink.addColorStop(.5,band?'#5a90ff60':'#6090fb70');
+     ink.addColorStop(1,band?'#2fd3f28a':'#7b61ff89');
+     ctx.strokeStyle=ink;ctx.lineWidth=.85;
+     for(let j=0;j<trail.length;j++){
+       const p=trail[j],t=j/(trail.length-1),dir=band?1:-1;
+       const y=height*(.5+dir*(.26+.14*(t-.5)));
+       const bend=(p.y-.5)*height*.68+Math.sin(phase+band*2+t*2)*height*.095;
+       const x=width*(.18+.64*p.x);
+       ctx.beginPath();ctx.moveTo(-8,y+dir*height*.09*Math.sin(phase+t*2));
+       ctx.bezierCurveTo(width*.21,y+dir*height*.19,x-width*.16,y+bend,x,y+bend);
+       ctx.bezierCurveTo(x+width*.16,y+bend,width*.83,y-dir*height*(.27-t*.22),width+8,y+height*.08*Math.cos(t+phase));
+       ctx.stroke();
+     }
+   }
+   frame=requestAnimationFrame(paint);
+ }
+ function gate(){
+   cancelAnimationFrame(frame);
+   if(!reduce.matches&&!document.hidden&&!$('accountDialog').open)frame=requestAnimationFrame(paint);
+ }
+ const controller=new AbortController(),options={signal:controller.signal,passive:true};
+ host.addEventListener('pointermove',move,options);
+ host.addEventListener('pointerdown',move,options);
+ window.addEventListener('resize',fit,options);
+ document.addEventListener('visibilitychange',gate,options);
+ $('accountDialog').addEventListener('close',gate,options);
+ $('welcomeLogin').addEventListener('click',()=>cancelAnimationFrame(frame),options);
+ reduce.addEventListener('change',gate,options);
+ fit();gate();
+ return ()=>{controller.abort();cancelAnimationFrame(frame)};
+}
+
+function startRibbonGlow(root, canvas) {
+    const MAX_DPR = 2;
+    const NAME = "RibbonGlow";
+    const LAYERS = 84;
+    const TWIST = 1.25;
+    const DRAG = 0.18;
+    const VERT_SRC = `#version 300 es
+const vec2 P[3] = vec2[3](vec2(-1.0, -1.0), vec2(3.0, -1.0), vec2(-1.0, 3.0));
+void main() { gl_Position = vec4(P[gl_VertexID], 0.0, 1.0); }
+`;
+    const FIELD_SRC = `#version 300 es
+precision highp float;
+uniform vec2 uRes;
+uniform float uTime;
+uniform vec3 uC1;
+uniform vec3 uC2;
+uniform float uSize;
+uniform float uAngle;
+uniform vec2 uMouse;
+uniform float uOn;
+uniform float uReach;
+uniform vec2 uVel;
+out vec4 o;
+
+const float TAU = 6.28318530718;
+const float LAYERS = ${LAYERS.toFixed(1)};
+const float TWIST = ${TWIST.toFixed(3)};
+const float DRAG = ${DRAG.toFixed(3)};
+const float GAIN = 0.62;
+const vec2 CENTRE = vec2(-0.62, 0.24);
+const float TILT = 0.6;
+const float ZOOM = 1.05;
+const float THETA = 2.13;
+const float SHEAR = 0.963;
+const float SHRINK = 0.953;
+const vec2 WARP_FREQ = vec2(0.42, 2.4);
+const vec2 WARP_AMP = vec2(0.13, 0.027);
+const vec2 ASPECT = vec2(2.1, 0.17);
+const float OFFSET = 0.36;
+const float GLOW = 0.0021;
+const float SOFT = 0.0019;
+const float FALLOFF = 0.37;
+const float PHASE = 12.0;
+const float CYCLE = 0.16;
+const float HUE_TRAVEL = 2.0;
+
+mat2 rot(float a) { float c = cos(a), s = sin(a); return mat2(c, s, -s, c); }
+
+void main() {
+  vec2 R = uRes;
+  vec2 pos = (gl_FragCoord.xy - 0.5 * R) / R.y;
+
+  // The plane swirls around the pointer and is dragged by its motion. Skipped
+  // outright at zero weight: mouse + (pos - mouse) does not round-trip, so
+  // Hover 0 would still nudge the frame by a float ulp.
+  vec2 d = pos - uMouse;
+  float w = uOn * exp(-dot(d, d) / (uReach * uReach));
+  if (w > 1e-4) pos = uMouse + rot(w * TWIST) * d * (1.0 - 0.3 * min(w, 1.0)) - uVel * min(w, 1.0) * DRAG;
+
+  pos = rot(uAngle) * pos / uSize;
+  float t = uTime * 0.49 + PHASE;
+  float breath = (-sin(uTime * 0.735) + sin(uTime * 0.49 + 1.0)) * 0.25 + 0.5;
+  vec2 u = rot(TILT) * ((pos - CENTRE) * (ZOOM - breath * 0.085));
+  mat2 fold = mat2(cos(THETA), sin(THETA), -SHEAR, cos(THETA));
+
+  vec3 col = vec3(0.0);
+  for (float i = 1.0; i <= LAYERS; i += 1.0) {
+    u.x -= sin(u.y * WARP_FREQ.x + t + i * 0.007) * WARP_AMP.x;
+    u.y -= sin(u.x * WARP_FREQ.y - t + i * 0.02) * WARP_AMP.y;
+    u = fold * u * SHRINK;
+    vec2 q = (u - vec2(OFFSET + breath * 0.1, 0.0)) * ASPECT;
+    float g = GLOW / (dot(q, q) + SOFT) * (0.25 + breath * 0.4);
+    float r = length(u);
+    float k = sin(i * CYCLE + t * 1.2 + r * HUE_TRAVEL) * 0.5 + 0.5;
+    col += g * mix(uC1, uC2, k) * (0.62 + 0.5 * k) * exp2(-r * FALLOFF);
+  }
+  vec3 x = max(col * GAIN, 0.0);
+  col = (x * (2.51 * x + 0.03)) / (x * (2.43 * x + 0.59) + 0.14);
+  col = pow(clamp(col, 0.0, 1.0), vec3(0.85, 0.92, 0.98));
+  col *= 1.0 - smoothstep(0.5, 1.6, length(pos)) * 0.07;
+  o = vec4(col, 1.0);
+}
+`;
+    const FINISH_SRC = `#version 300 es
+precision highp float;
+uniform sampler2D uField;
+uniform vec2 uRes;
+uniform float uTime;
+uniform vec3 uBg;
+uniform float uPaper;
+out vec4 o;
+
+float ign(vec2 p, float f) { p += 5.588238 * mod(f, 64.0); return fract(52.9829189 * fract(0.06711056 * p.x + 0.00583715 * p.y)); }
+
+void main() {
+  vec2 frag = gl_FragCoord.xy;
+  vec3 L = max(texture(uField, frag / uRes).rgb, 0.0);
+  // Dark ground: the ribbons are light, screened over it. Light ground: the
+  // same hues laid on as pigment, the paper showing where the light is dim.
+  vec3 dark = uBg + L * (1.0 - uBg);
+  float strength = clamp(max(L.r, max(L.g, L.b)), 0.0, 1.0);
+  vec3 paper = uBg * (1.0 - strength) + L * 0.96;
+  vec3 col = mix(dark, paper, uPaper);
+  col += (ign(frag, floor(uTime * 24.0)) - 0.5) / 255.0;
+  o = vec4(clamp(col, 0.0, 1.0), 1.0);
+}
+`;
+    function clampN(v, lo, hi) {
+        return v < lo ? lo : v > hi ? hi : v;
+    }
+    function link(gl, frag, label) {
+        const shader = (type, src)=>{
+            const sh = gl.createShader(type);
+            if (!sh) return null;
+            gl.shaderSource(sh, src);
+            gl.compileShader(sh);
+            if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+                console.error(`${NAME} ${label} shader:`, gl.getShaderInfoLog(sh));
+                gl.deleteShader(sh);
+                return null;
+            }
+            return sh;
+        };
+        const vs = shader(gl.VERTEX_SHADER, VERT_SRC);
+        const fs = shader(gl.FRAGMENT_SHADER, frag);
+        if (!vs || !fs) return null;
+        const prog = gl.createProgram();
+        if (!prog) return null;
+        gl.attachShader(prog, vs);
+        gl.attachShader(prog, fs);
+        gl.linkProgram(prog);
+        gl.deleteShader(vs);
+        gl.deleteShader(fs);
+        if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+            console.error(`${NAME} ${label} link:`, gl.getProgramInfoLog(prog));
+            gl.deleteProgram(prog);
+            return null;
+        }
+        return prog;
+    }
+    function locations(gl, prog, names) {
+        const out = {};
+        for (const n of names)out[n] = gl.getUniformLocation(prog, n);
+        return out;
+    }
+    function fieldTarget(gl) {
+        const fbo = gl.createFramebuffer();
+        let tex = null;
+        let w = 0;
+        let h = 0;
+        let half = !!gl.getExtension("EXT_color_buffer_float");
+        return {
+            fbo,
+            texture: ()=>tex,
+            width: ()=>w,
+            height: ()=>h,
+            resize (nw, nh) {
+                if (nw === w && nh === h && tex) return;
+                for(let attempt = 0; attempt < 2; attempt++){
+                    if (tex) gl.deleteTexture(tex);
+                    tex = gl.createTexture();
+                    gl.bindTexture(gl.TEXTURE_2D, tex);
+                    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+                    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+                    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+                    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+                    gl.texImage2D(gl.TEXTURE_2D, 0, half ? gl.RGBA16F : gl.RGBA8, nw, nh, 0, gl.RGBA, half ? gl.HALF_FLOAT : gl.UNSIGNED_BYTE, null);
+                    gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+                    gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tex, 0);
+                    const ok = gl.checkFramebufferStatus(gl.FRAMEBUFFER) === gl.FRAMEBUFFER_COMPLETE;
+                    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+                    if (ok || !half) break;
+                    half = false;
+                }
+                w = nw;
+                h = nh;
+            },
+            dispose () {
+                if (tex) gl.deleteTexture(tex);
+                gl.deleteFramebuffer(fbo);
+            }
+        };
+    }
+    function trackPointer(root) {
+        const p = {
+            tx: 0,
+            ty: 0,
+            inside: false,
+            seen: false
+        };
+        const read = (e)=>{
+            const r = root.getBoundingClientRect();
+            const sx = root.offsetWidth / (r.width || 1);
+            const sy = root.offsetHeight / (r.height || 1);
+            p.tx = (e.clientX - r.left) * sx;
+            p.ty = (e.clientY - r.top) * sy;
+            p.inside = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+            p.seen = true;
+        };
+        const out = (e)=>{
+            if (!e.relatedTarget) p.inside = false;
+        };
+        window.addEventListener("pointermove", read, {
+            passive: true
+        });
+        window.addEventListener("pointerdown", read, {
+            passive: true
+        });
+        document.addEventListener("pointerout", out);
+        return {
+            p,
+            dispose () {
+                window.removeEventListener("pointermove", read);
+                window.removeEventListener("pointerdown", read);
+                document.removeEventListener("pointerout", out);
+            }
+        };
+    }
+    const v = {
+        speed: 1,
+        size: 1,
+        angle: -Math.PI,
+        hover: 1,
+        reach: 240
+    };
+    const rgb = (hex)=>[
+            1,
+            3,
+            5
+        ].map((i)=>parseInt(hex.slice(i, i + 2), 16) / 255);
+    const c1 = rgb('#2FD3F2'), c2 = rgb('#7B61FF'), bg = rgb('#0B0A10');
+    const gl = canvas.getContext("webgl2", {
+        antialias: false,
+        alpha: false,
+        depth: false,
+        stencil: false
+    });
+    if (!gl) return null;
+    const field = link(gl, FIELD_SRC, "field");
+    const finish = link(gl, FINISH_SRC, "finish");
+    if (!field || !finish) return;
+    const uf = locations(gl, field, [
+        "uRes",
+        "uTime",
+        "uC1",
+        "uC2",
+        "uSize",
+        "uAngle",
+        "uMouse",
+        "uOn",
+        "uReach",
+        "uVel"
+    ]);
+    const un = locations(gl, finish, [
+        "uField",
+        "uRes",
+        "uTime",
+        "uBg",
+        "uPaper"
+    ]);
+    const vao = gl.createVertexArray();
+    gl.bindVertexArray(vao);
+    const target = fieldTarget(gl);
+    const pointer = trackPointer(root);
+    const ptr = pointer.p;
+    let mx = 0;
+    let my = 0;
+    let vx = 0;
+    let vy = 0;
+    let on = 0;
+    let raf = 0;
+    let last = -1;
+    let clock = 0;
+    const render = (now)=>{
+        raf = requestAnimationFrame(render);
+        const dt = last < 0 ? 0 : clampN((now - last) / 1000, 0, 0.05);
+        last = now;
+        clock = (clock + dt * v.speed) % 3600;
+        const dpr = Math.min(window.devicePixelRatio || 1, MAX_DPR);
+        const cw = canvas.clientWidth || 1200;
+        const ch = canvas.clientHeight || 800;
+        const bw = Math.max(1, Math.round(cw * dpr));
+        const bh = Math.max(1, Math.round(ch * dpr));
+        if (canvas.width !== bw || canvas.height !== bh) {
+            canvas.width = bw;
+            canvas.height = bh;
+        }
+        target.resize(Math.max(1, Math.round(bw / 2)), Math.max(1, Math.round(bh / 2)));
+        const present = ptr.inside ? 1 : 0;
+        if (present && on < 0.02) {
+            mx = ptr.tx;
+            my = ptr.ty;
+        }
+        on += (present - on) * (1 - Math.exp(-dt * 5));
+        const k = 1 - Math.exp(-dt * 16);
+        const nx = mx + (ptr.tx - mx) * k;
+        const ny = my + (ptr.ty - my) * k;
+        if (dt > 0) {
+            const kv = 1 - Math.exp(-dt * 8);
+            vx += ((nx - mx) / dt - vx) * kv;
+            vy += ((ny - my) / dt - vy) * kv;
+        }
+        mx = nx;
+        my = ny;
+        const vLen = Math.hypot(vx, vy) / ch;
+        const vCap = vLen > 3 ? 3 / vLen : 1;
+        const bgLum = 0.2126 * bg[0] + 0.7152 * bg[1] + 0.0722 * bg[2];
+        gl.bindFramebuffer(gl.FRAMEBUFFER, target.fbo);
+        gl.viewport(0, 0, target.width(), target.height());
+        gl.useProgram(field);
+        gl.uniform2f(uf.uRes, target.width(), target.height());
+        gl.uniform1f(uf.uTime, clock);
+        gl.uniform3f(uf.uC1, c1[0], c1[1], c1[2]);
+        gl.uniform3f(uf.uC2, c2[0], c2[1], c2[2]);
+        gl.uniform1f(uf.uSize, v.size);
+        gl.uniform1f(uf.uAngle, v.angle);
+        gl.uniform2f(uf.uMouse, (mx - cw / 2) / ch, (ch / 2 - my) / ch);
+        gl.uniform1f(uf.uOn, on * v.hover);
+        gl.uniform1f(uf.uReach, v.reach / ch);
+        gl.uniform2f(uf.uVel, vx / ch * vCap, -vy / ch * vCap);
+        gl.drawArrays(gl.TRIANGLES, 0, 3);
+        gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+        gl.viewport(0, 0, bw, bh);
+        gl.useProgram(finish);
+        gl.activeTexture(gl.TEXTURE0);
+        gl.bindTexture(gl.TEXTURE_2D, target.texture());
+        gl.uniform1i(un.uField, 0);
+        gl.uniform2f(un.uRes, bw, bh);
+        gl.uniform1f(un.uTime, clock);
+        gl.uniform3f(un.uBg, bg[0], bg[1], bg[2]);
+        gl.uniform1f(un.uPaper, clampN((bgLum - 0.35) / 0.3, 0, 1));
+        gl.drawArrays(gl.TRIANGLES, 0, 3);
+    };
+    const controller = new AbortController();
+    const opts = {
+        signal: controller.signal
+    };
+    function updatePlayback() {
+        cancelAnimationFrame(raf);
+        last = -1;
+        if (!document.hidden && !$('accountDialog').open) {
+            if (reduce.matches) {
+                render(performance.now());
+                cancelAnimationFrame(raf);
+            } else raf = requestAnimationFrame(render);
+        }
+    }
+    document.addEventListener('visibilitychange', updatePlayback, opts);
+    reduce.addEventListener('change', updatePlayback, opts);
+    $('welcomeLogin').addEventListener('click', ()=>cancelAnimationFrame(raf), opts);
+    $('accountDialog').addEventListener('close', updatePlayback, opts);
+    updatePlayback();
+    return ()=>{
+        controller.abort();
+        cancelAnimationFrame(raf);
+        pointer.dispose();
+        target.dispose();
+        gl.deleteVertexArray(vao);
+        gl.deleteProgram(field);
+        gl.deleteProgram(finish);
+    };
+}
+
+function mountWelcomeBackground(intro){
+ const surface=$('ribbonGlow');
+ try{
+   const dispose=startRibbonGlow(intro,surface);
+   if(dispose)return dispose;
+ }catch(error){console.warn('Ribbon Glow unavailable',error)}
+ surface.hidden=true;
+ return welcomeMotion(intro);
+}
+function openDashboard(){
+ const intro=document.querySelector?.('#intro');
+ if(window.history&&'scrollRestoration' in window.history)window.history.scrollRestoration='manual';
+ if(!window.location?.hash)window.scrollTo(0,0);
+ if(!intro)return;
+ const stopWaves=mountWelcomeBackground(intro);
+ const mast=document.querySelector('.mast'),logo=intro.querySelector('.brand');
+ const fullKey='mixpilot-vector-opening';
+ let seen=false,done=false;
+ try{seen=localStorage.getItem(fullKey)==='1'}catch{}
+ function finish(){
+   if(done)return;
+   done=true;
+   intro.remove();
+   stopWaves();
+   mountMotion();
+   document.body.classList.remove('opening');
+   for(const node of [mast,$('main'),$('footer')])node.inert=false;
+   $('main').focus({preventScroll:true});
+   try{localStorage.setItem(fullKey,'1')}catch{}
+   if(!reduce.matches&&mast.animate){
+     mast.animate([{opacity:.6},{opacity:1}],{duration:230});
+     $('main').animate([{opacity:.28,transform:'translateY(12px) scale(.988)'},{opacity:1,transform:'none'}],{duration:540,easing:'cubic-bezier(.18,.78,.22,1)'});
+   }
+ }
+ document.body.classList.add('opening');
+ for(const node of [mast,$('main'),$('footer'),document.querySelector('.skip')])node.inert=true;
+ $('welcomeStart').onclick=()=>{
+   const skip=document.querySelector('.skip');
+   if(skip)skip.inert=false;
+   if(reduce.matches||!intro.animate)return finish();
+   dock();
+ };
+ if(reduce.matches||!intro.animate)return;
+ const pace=seen ? .43 : 1;
+ const ease='cubic-bezier(.19,.83,.22,1)';
+ function play(node,frames,duration,delay=0,easing=ease){
+   return node.animate(frames,{duration:duration*pace,delay:delay*pace,easing,fill:'both'});
+ }
+ const mark=logo.querySelector('i');
+ const center=logo.getBoundingClientRect().width/2-mark.offsetWidth/2;
+ play(mark,[
+   {opacity:0,transform:'translateX('+center+'px) scale(.3) rotate(-36deg)',filter:'blur(9px)'},
+   {opacity:1,transform:'translateX('+center+'px) scale(1.08) rotate(0deg)',filter:'blur(0)',offset:.4},
+   {opacity:1,transform:'translateX(0) scale(1) skew(-9deg)',filter:'blur(0)'}
+ ],1180,50,'cubic-bezier(.42,0,.2,1)');
+ logo.querySelectorAll('b').forEach((letter,i)=>{
+   play(letter,[{opacity:0,transform:'perspective(400px) translateY(35%) rotateX(-60deg)',filter:'blur(8px)'},{opacity:1,transform:'none',filter:'blur(0px)'}],620,660+i*49)
+ });
+ intro.querySelectorAll('.orbit').forEach((ring,i)=>{
+   play(ring,[{opacity:0,transform:'scale(.1)'},{opacity:.77,offset:.33},{opacity:0,transform:'scale(1.45)'}],1760,60+i*160);
+ });
+ play(intro.querySelector('.byline'),[{opacity:0,transform:'translateY(7px)',filter:'blur(4px)'},{opacity:1,transform:'none',filter:'blur(0)'}],620,1100);
+ play(intro.querySelector('.welcomeActions'),[{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'none'}],540,1290);
+ intro.querySelector('.glint').style.opacity=1;
+ play(intro.querySelector('.glint'),[{transform:'translateX(-120%)'},{transform:'translateX(120%)'}],820,1390,'ease-in-out');
+ function dock(){
+   if(done||intro.dataset.leaving)return;
+   intro.dataset.leaving='true';
+   $('welcomeLogin').disabled=true;
+   $('welcomeStart').disabled=true;
+   play(intro.querySelector('.byline'),[{opacity:1},{opacity:0}],190);
+   play(intro.querySelector('.welcomeActions'),[{opacity:1},{opacity:0,transform:'translateY(9px)'}],220);
+   const a=logo.getBoundingClientRect(),b=mast.querySelector('.brand').getBoundingClientRect();
+   const x=b.left+b.width/2-a.left-a.width/2,y=b.top+b.height/2-a.top-a.height/2;
+   play(logo,[{transform:'none'},{transform:'translate3d('+x+'px,'+y+'px,0) scale('+b.width/a.width+')'}],850,0,'cubic-bezier(.65,0,.21,1)');
+   const exit=play(intro,[{opacity:1},{opacity:0}],435,530,'ease-in-out');
+   exit.onfinish=exit.oncancel=finish;
+ };
+
+}
+function smoothGo(n){
+ if(reduce.matches||!document.startViewTransition||window.innerWidth<761)return go(n);
+ document.startViewTransition(()=>go(n));
+}
+async function runSimulation(b){
+ if(runPending)return;
+ runPending=true;b.disabled=true;
+ const bar=b.closest('.runbar'),message=bar.querySelector('strong');
+ bar.classList.add('busy');
+ const stages=[['Checking inputs',()=>hydrated(s)],['Evaluating channel allocation',()=>calc(s).spend],['Calculating demand and profit',getCurve],['Preparing recommendations',()=>recommendations(calc(s))]];
+   b.textContent='Simulating…';
+   document.body.classList.add('calculating');
+ try{
+   for(const [label,work] of stages){
+     if(!bar.isConnected)return;
+     message.textContent=label;work();
+     if(!reduce.matches)await new Promise(resolve=>requestAnimationFrame(()=>resolve()));
+   }
+   if(!bar.isConnected)return;
+   logEvent('Ran simulation · '+s.name);
+   smoothGo(3);announce('✓ Simulation complete');
+ }finally{document.body.classList.remove('calculating');runPending=false;b.disabled=false;b.textContent='Run simulation →'}
+}
+function wireExperience(){
+ if(!document.querySelector)return;
+ document.addEventListener('input',e=>{
+   if(e.target.type==='range')colorTrack(e.target);
+   if(page===2&&$('quickProfit'))$('quickProfit').textContent='Monthly profit '+money(calc(s).profit);
+ });
+ document.addEventListener('pointerdown',e=>{
+   if(reduce.matches||!e.target.closest('button,summary'))return;
+   const wave=document.createElement('i');wave.className='ripple';wave.style.left=e.clientX+'px';wave.style.top=e.clientY+'px';
+   document.body.append(wave);setTimeout(()=>wave.remove(),560);
+ });
+ document.addEventListener('pointermove',e=>{
+   if(reduce.matches||e.pointerType!=='mouse')return;
+   const b=e.target.closest('button.primary');if(!b)return;
+   const rect=b.getBoundingClientRect();
+   b.style.translate=((e.clientX-rect.left-rect.width/2)*.06)+'px '+((e.clientY-rect.top-rect.height/2)*.09)+'px';
+   b.onpointerleave=()=>b.style.removeProperty('translate');
+ });
+ document.addEventListener('click',e=>{if(e.target.closest('#runSimulation'))runSimulation($('runSimulation'))});
+ const dialog=$('accountDialog');
+ dialog.addEventListener('cancel',e=>{e.preventDefault();closeAccount()});
+}
+function closeAccount(){
+ const modal=$('accountDialog');
+ if(reduce.matches||!modal.animate)return modal.close();
+ modal.animate([{opacity:1,transform:'none'},{opacity:0,transform:'translate(8%,-8%) scale(.88)'}],{duration:210,easing:'ease-in'}).onfinish=()=>modal.close();
+}
+
+function render(){let r=calc(s),h='';navigation();$('footer').innerHTML=page?`<button id="back">← Back</button><small>${page} of 7</small><button class="primary" data-go="${page+1}" ${page===7||(page===1&&!industryChosen)?'disabled':''}>Next →</button>`:'<small>MixPilot AI · Marketing intelligence simulator</small><small>Created by Prem Kakulte</small>';
+if(page===0){
+ const landing=homePage();
+ const split=landing.indexOf('</section>')+'</section>'.length;
+ h=landing.slice(0,split)+dashboard(r)+landing.slice(split);
+}
+if(page===1&&!industryChosen)h='<div class="eyebrow">Business setup</div><h2>Select your industry.</h2><p>Choose an editable monthly business model to begin.</p>'+industryCards();
+if(page===1&&industryChosen)h=`<div class="eyebrow">01 / Configure</div><h2>Build your business profile.</h2><p>Define your baseline monthly business economics.</p><div class="card fields"><div><label for="industry">Industry</label><select id="industry">${Object.keys(industries).map(x=>`<option ${x===s.industry?'selected':''}>${x}</option>`).join('')}</select></div>${s.industry==='Others'?`<div><label for="customIndustry">Your industry</label><input type="text" maxlength="80" id="customIndustry" data-field="customIndustry" value="${esc(s.customIndustry||'')}" placeholder="e.g. Interior design"><small>Start with the sample values below and adjust them for your industry.</small></div>`:''}${field('name','Business name','text')}${field('product','Product / service','text')}${field('price','Selling price (₹)')}${field('cost','Unit variable cost (₹)')}${field('segment','Target customer segment','text')}${field('market','Geographical market','text')}${field('route','Distribution channels','text')}${field('online','Online sales share (%)')}${field('baseOutlets','Baseline retail outlets')}${field('outlets','Current retail outlets')}${field('base','Baseline monthly demand')}${field('fixed','Monthly fixed costs (₹)')}${field('budget','Monthly ad budget (₹)')}</div><details><summary>Model assumptions</summary><div class="fields">${field('elasticity','Price elasticity')}${field('responsiveness','Advertising responsiveness')}${field('sensitivity','Distribution sensitivity')}${field('capacity','Capacity (multiple of baseline demand)')}</div></details><p class="note">Presets are synthetic, not industry benchmarks. Baseline demand refers to no advertising at the industry reference price.</p>`;
+if(page===2)h=`<div class="eyebrow">02 / Experiment</div><h2>Marketing control room.</h2><p>Change the 4Ps and see estimated outcomes update instantly.</p><div class="runbar"><strong id="quickProfit">Monthly profit ${money(r.profit)}</strong><button class="primary" id="runSimulation">Run simulation →</button></div><div id="live">${metrics(r)}${insights(r)}</div><div class="split"><div class="card"><h3>01 · Product</h3>${slider('quality','Product quality',0,100,1,'%')}${['differentiation','variety','positioning','value'].map(k=>slider(k,k[0].toUpperCase()+k.slice(1),0,100,1,'%')).join('')}${field('improvements','Improvement plan','text')}${slider('packaging','Packaging appeal',0,100,1,'%')}</div><div class="card"><h3>02 · Price</h3>${slider('price','Selling price (₹)',0,Math.max(s.price,industries[s.industry][0]*3),1)}${field('competitor','Competitor reference price (₹)')}${field('pricing','Pricing strategy notes','text')}${field('offer','Promotional offer notes','text')}${slider('discount','Discount',0,60,1,'%')}</div><div class="card"><h3>03 · Place</h3>${slider('distribution','Distribution index',20,300,1,'%')}${['availability','coverage','efficiency'].map(k=>slider(k,k[0].toUpperCase()+k.slice(1),0,100,1,'%')).join('')}${slider('online','Online share',0,100,1,'%')}<small id="offlineShare">Offline share: ${100-s.online}%</small></div><div class="card"><h3>04 · Promotion</h3>${slider('budget','Monthly ad spend (₹)',0,Math.max(s.budget,industries[s.industry][4]*5),1000)}${channels.map((c,j)=>`<div class="control"><label for="ch-${j}">${c}<b class="accent" id="cv-${j}">${s.allocation[j]} pts</b></label><input id="ch-${j}" type="range" min="0" max="100" data-channel="${j}" value="${s.allocation[j]}"></div>`).join('')}<small>Weights normalize to 100% of spend. All zero weights means no spend.</small></div></div>`;
+if(page===3)h=`<div class="eyebrow">03 / Intelligence</div><h2>Performance analytics.</h2><p>${esc(s.name)} · ${esc(industryName(s))} · Monthly projections</p>${metrics(r)}${r.profit<0?'<p class="note bad">Operating costs exceed contribution after advertising.</p>':''}${insights(r)}<div class="split"><div class="card"><h3>Financial breakdown</h3>${bars([['Revenue',r.revenue],['Variable costs',r.variable],['Marketing',r.marketing],['Fixed costs',s.fixed],['Operating profit',r.profit]])}</div><div class="card"><h3>Channel allocation</h3>${bars(channels.map((c,j)=>[c,r.spend[j]]))}</div><div class="card"><h3>Unit economics</h3>${line('Realized price',money(r.price))}${line('Unit cost',money(s.cost))}${line('Unit contribution',money(r.price-s.cost))}${line('Total contribution',money(r.contribution))}${line('Operating margin',pct(r.margin))}${line('Incremental units from ads',num(r.units-r.organic))}${line('Incremental contribution',money(r.increment))}</div></div><div class="card"><h3>Channel response scores</h3>${channels.map((c,j)=>line(c,r.ch[j].toFixed(3))).join('')}<p>Each score weights log-scaled spend by channel efficiency and online share. Higher spend produces diminishing returns.</p><h3>Demand drivers</h3>${[['Price',r.pf],['Advertising',r.af],['Distribution',r.df],['Product',r.qf]].map(([k,v])=>line(k,v.toFixed(2)+'×')).join('')}<p class="note">Demand = baseline × price × advertising × distribution × product factors, capped at the configured capacity. ROI = (incremental contribution − ad spend) / ad spend. All factors are illustrative.</p></div>`;
+if(page===4)h=labPage(r);if(page===5)h=optimizerPage(r);if(page===6)h='<div class="eyebrow">Rule-based strategy advisor</div><h2>Your strategy briefing.</h2><p>Recommendations derived from your current simulation.</p><div class="split">'+recommendations(r).map(([k,v])=>'<section class="card"><h3>'+esc(k)+'</h3><p>'+esc(v)+'</p></section>').join('')+'</div><div class="actions"><button class="primary" data-go="5">Optimize strategy →</button></div>';if(page===7)h=reportPage(r);
+$('main').classList.toggle('home',page===0);$('main').innerHTML=h;mountMotion();enterScene();afterRender();}
+function selectIndustry(k){const i=industries[k];s={...s,...defaults,competitor:i[0],baseCompetitor:i[0],elasticity:i[5],responsiveness:i[6],industry:k,price:i[0],cost:i[1],base:i[2],fixed:i[3],budget:i[4],discount:0,product:({'FMCG':'Soft drink','Fashion & Apparel':'T-shirt','Food & Beverage':'Cafe meal','Electronics':'Smartphone','Retail & E-commerce':'Retail product',"Healthcare & Wellness":"Wellness appointment","Education & EdTech":"Online course","Travel & Hospitality":"Travel booking","Real Estate":"Brokerage service","Automotive":"Vehicle service","Media & Entertainment":"Event ticket","Beauty & Personal Care":"Skincare product","Technology & SaaS":"Monthly subscription","Others":"Product or service"})[k]};}
+function go(n){
+ if(n<0||n>7)return;
+ if(n===1&&page===0)industryChosen=false;
+ if(n>=2)industryChosen=true;
+ page=n;opt=null;render();window.scrollTo(0,0);$('main').focus({preventScroll:true});
+}
+function persist(){try{localStorage.setItem('mixpilot-scenarios',JSON.stringify(saved));return true}catch{return false}}
+function save(name,state){saved.push({name,state:structuredClone(state)});const ok=persist();logEvent('Saved strategy · '+name);render();announce(ok?'Scenario saved':'Scenario saved for this session only')}
+// Entrances run once per navigation, keeping active forms steady on edits.
+let lastScene='',revealObserver;
+function enterScene(){
+ const key=page+':'+(page===1&&industryChosen);
+ const isNewScene=lastScene!==key;
+ lastScene=key;
+ revealObserver?.disconnect();
+ if(!isNewScene)return;
+ const root=$('main');if(reduce.matches||!root.querySelectorAll)return;
+ const items=root.querySelectorAll('.hero>div,.bandhead,.tool,.category,.card,main>h2,main>.eyebrow,.heading');
+ if(typeof IntersectionObserver==='function'){
+   revealObserver=new IntersectionObserver(entries=>{let order=0;for(const {target,isIntersecting} of entries){if(!isIntersecting)continue;target.style.setProperty('--delay',Math.min(order++,6)*75+'ms');target.setAttribute('data-enter','');revealObserver.unobserve(target)}},{threshold:0,rootMargin:'0px 0px -8px 0px'});
+   items.forEach(el=>revealObserver.observe(el));
+ }else items.forEach(el=>el.setAttribute('data-enter',''));
+}
+function attachLens(){
+ const halo=$('lensPointer');if(!halo||!window.addEventListener)return;
+ const fine=matchMedia('(hover:hover) and (pointer:fine)');
+ let frame=0,active=false,x=0,y=0,px=0,py=0,hot=null,target=null;
+ function resetCard(){if(!hot)return;for(const k of ['--rx','--ry','--mx','--my','--shift'])hot.style.removeProperty(k);hot=null}
+ function hide(){active=false;target=null;cancelAnimationFrame(frame);frame=0;halo.classList.remove('lit','over');resetCard()}
+ function paint(){
+   frame=0;if(!active)return;px+=(x-px)*.28;py+=(y-py)*.28;
+   halo.style.transform='translate3d('+px+'px,'+py+'px,0) translate(-50%,-50%)';
+   if(target!==hot){resetCard();hot=target}
+   if(hot&&hot.isConnected){const r=hot.getBoundingClientRect(),u=(x-r.left)/Math.max(1,r.width),v=(y-r.top)/Math.max(1,r.height);
+     hot.style.setProperty('--mx',x-r.left+'px');hot.style.setProperty('--my',y-r.top+'px');
+     hot.style.setProperty('--shift',(u-.5)*6+'px');hot.style.setProperty('--rx',(0.5-v)*7+'deg');hot.style.setProperty('--ry',(u-.5)*8+'deg')}
+   if(Math.abs(x-px)+Math.abs(y-py)>.35)frame=requestAnimationFrame(paint);
+ }
+ document.addEventListener('pointermove',e=>{
+   if(!fine.matches||reduce.matches||e.pointerType==='touch'||e.target.closest('input,textarea,[contenteditable]'))return hide();
+   x=e.clientX;y=e.clientY;if(!active){px=x;py=y;active=true}
+   target=e.target.closest('.tool,.category,.card,.instrument');halo.classList.add('lit');
+   halo.classList.toggle('over',!!e.target.closest('button,a,input,select,summary,canvas'));
+   if(!frame)frame=requestAnimationFrame(paint);
+ },{passive:true});
+ document.addEventListener('pointerout',e=>{if(!e.relatedTarget)hide()});window.addEventListener('blur',hide);
+ document.addEventListener('keydown',hide);document.addEventListener('visibilitychange',()=>{if(document.hidden)hide()});
+ reduce.addEventListener('change',hide);fine.addEventListener('change',hide);
+}
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.industry){if(s.industry!==d.industry||!s.baseCompetitor)selectIndustry(d.industry);industryChosen=true;page=1;go(1);focusIndustryName();return}
+ if(d.go==='0'){
+   if(page!==0)go(0);
+   const overview=document.querySelector?.('#overview');
+   overview?.scrollIntoView({behavior:reduce.matches?'instant':'smooth'});
+   overview?.focus({preventScroll:true});
+   return;
+ }
+ if(d.go!==undefined)return smoothGo(+d.go);
+ if(b.id==='back'){if(page===1&&industryChosen){industryChosen=false;return smoothGo(1)}return smoothGo(page-1)}
+ if(b.id==='launch')return go(page?0:1);
+ if(b.id==='save')return save($('scenarioName').value.trim()||'Strategy',s);
+ if(d.preset){const p=presets[d.preset];return save(d.preset,{...s,...(typeof p==='function'?p(s):p)})}
+ if(d.load!==undefined){s=structuredClone(saved[+d.load].state);return go(2)}
+ if(d.duplicate!==undefined){const a=saved[+d.duplicate];return save(a.name+' copy',a.state)}
+ if(d.update!==undefined){saved[+d.update].state=structuredClone(s);const ok=persist();render();return announce(ok?'Scenario updated':'Updated for this session only')}
+ if(d.delete!==undefined){const row=b.closest('tr');if(row?.animate&&!reduce.matches){b.disabled=true;const item=saved[+d.delete];await row.animate([{opacity:1},{opacity:0,transform:'scale(.94)'}],{duration:180}).finished;const i=saved.indexOf(item);if(i<0)return;saved.splice(i,1);persist();render();return announce('Scenario removed')}saved.splice(+d.delete,1);const ok=persist();render();return announce(ok?'Scenario removed':'Removed for this session only')}
+ if(b.id==='optimize'){opt=bestMix(s,limits)||{error:'No feasible mix. Minimums must total at most 100%, maximums at least 100%, and each minimum must be within its maximum.'};render();return}
+ if(b.id==='apply'&&opt?.allocation){s.allocation=[...opt.allocation];logEvent('Applied optimized allocation');return go(3)}
+ if(b.id==='print')return window.print();
+ if(['download','csv'].includes(b.id)&&b.animate&&!reduce.matches){
+   b.animate([{transform:'scale(.96)'},{transform:'scale(1.04)'},{transform:'none'}],{duration:400});
+   const label=b.textContent;b.disabled=true;b.textContent='✓ Ready';setTimeout(()=>{b.textContent=label;b.disabled=false},1200);
+ }
+ if(b.id==='download')return downloadFile('MixPilot-Report.txt',reportText(),'text/plain;charset=utf-8');
+ if(b.id==='csv'){const r=calc(s);return downloadFile('MixPilot-Performance.csv','Metric,Value,Unit\r\n'+[['Units sold',r.units,'units'],['Revenue',r.revenue,'INR'],['Variable costs',r.variable,'INR'],['Fixed costs',s.fixed,'INR'],['Contribution',r.contribution,'INR'],['Marketing',r.marketing,'INR'],['Profit',r.profit,'INR'],['Operating margin',r.margin===null?'':r.margin*100,'%'],['Marketing ROI',r.roi===null?'':r.roi*100,'%'],...channels.map((c,i)=>[c,r.spend[i],'INR'])].map(x=>x.join(',')).join('\r\n'),'text/csv;charset=utf-8')}
+ if(b.id==='copy'){try{await navigator.clipboard.writeText(reportText());announce('Report copied')}catch{const t=document.createElement('textarea');t.value=reportText();document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();announce(ok?'Report copied':'Copy unavailable. Download the text report instead.')}return}
+});
+document.addEventListener('input',e=>{
+ const x=e.target,k=x.dataset.field;if(k){if(x.type==='number'){const [min,max]=rangeLimits(k);const valid=x.value!==''&&Number.isFinite(+x.value)&&+x.value>=min&&+x.value<=max;x.setCustomValidity(valid?'':`Enter a value from ${min} to ${max}.`);if(!valid){x.reportValidity();return}s[k]=+x.value}else s[k]=x.value;if(page===2)liveUpdate();if(page===5){opt=null;$('optOutput').replaceChildren();x.closest('.card').querySelector('.line b').textContent=money(calc(s).profit)}}
+ if(x.dataset.slide){const k=x.dataset.slide;s[k]=+x.value;if(k==='online')$('offlineShare').textContent='Offline share: '+(100-s.online)+'%';$('v-'+k).textContent=num(+x.value)+(x.dataset.suffix||'');liveUpdate()}
+ if(x.dataset.channel!==undefined){s.allocation[+x.dataset.channel]=+x.value;$('cv-'+x.dataset.channel).textContent=x.value+' pts';liveUpdate()}
+});
+document.addEventListener('change',e=>{const x=e.target;if(x.id==='industry'){selectIndustry(x.value);render();focusIndustryName()}else if(x.dataset.limit){const [j,n]=x.dataset.limit.split(',').map(Number);limits[j][n]=+x.value;opt=null;$('optOutput').replaceChildren()}else if(x.dataset.field&&x.type==='number'&&!x.validity.valid){x.value=s[x.dataset.field];x.setCustomValidity('');announce('Kept the last valid value')}});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);if(id==='main')return;e.preventDefault();if(page)go(0);if(id==='home')window.scrollTo(0,0);else $(id)?.scrollIntoView()});
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');reduce.addEventListener('change',()=>{if(!page)mountMotion()});initialize();render();attachLens();</script>
+<dialog id="accountDialog" aria-labelledby="accountTitle"><div class="account-top"><div class="brand"><i></i> MixPilot <span>AI</span></div><button id="accountClose" aria-label="Close account window">✕</button></div><div id="accountContent"></div></dialog><script>
+(()=>{
+const dialog=document.getElementById('accountDialog'), content=document.getElementById('accountContent'), open=document.getElementById('accountOpen');
+let profile=null, businesses=[], reports=[], view='signup';
+const disclaimer='<div class="account-note">Account preview · No real account is created. No password or email is collected or sent. Demo profile, businesses and reports are temporary; existing Scenario Lab storage remains local to this browser.</div>';
+const pending='Not connected yet. This feature will be enabled when Supabase authentication and email/OAuth settings are configured.';
+function title(t,p){return `<div class="eyebrow">YOUR MARKETING WORKSPACE</div><h2 id="accountTitle">${t}</h2><p>${p}</p>`}
+function btn(t,a,cls=''){return `<button type="button" class="${cls}" data-account="${a}">${t}</button>`}
+function show(v){view=v;let h='';
+if(v==='signup'||v==='login'){let sign=v==='signup';h=title(sign?'Create your account':'Welcome back',sign?'Preview your personal MixPilot workspace.':'Preview the future sign-in experience.')+disclaimer+`<form id="accountPreviewForm" class="account-form">${sign?'<label for="demoName">Display name (optional demo alias)</label><input id="demoName" maxlength="60" placeholder="Demo User" autocomplete="off">':''}<label>Email address · available at launch</label><input type="email" disabled placeholder="name@example.com"><label for="samplePassword">Sample password · demo only</label><input id="samplePassword" type="password" value="DemoOnly123" readonly><button type="button" data-account="togglepass">Show sample password</button>${sign?'<label>Confirm password · available at launch</label><input type="password" disabled placeholder="Not collected"><label><input type="checkbox" required> I understand this is a local account demo.</label>':''}<button class="primary" type="submit">${sign?'Preview account →':'Preview sign in →'}</button></form><div class="account-links">${btn('Continue with Google','google')}${btn('Continue as guest','guest')}</div><div class="account-links">${btn(sign?'Already registered? Sign in':'New here? Create account',sign?'login':'signup')}${btn('Forgot password?','reset')}</div>`;}
+else if(['google','reset','verify'].includes(v)){h=title(({google:'Continue with Google',reset:'Reset password',verify:'Verify your email'})[v],pending)+disclaimer+`<div class="account-note">${v==='google'?'Google OAuth will be configured before launch.':v==='reset'?'A secure password reset link will be sent through the future email service.':'An email confirmation link will be sent after registration is activated.'}</div>`+btn('← Back',profile?'profile':'login');}
+else {if(!profile){show('signup');return}h=title('Hello, '+esc(profile.name),'Your demo account workspace.')+disclaimer+'<div class="account-menu">'+[['profile','Profile'],['businesses','My businesses'],['scenarios','Saved simulations'],['reports','My reports']].map(([a,t])=>btn(t,a,a===v?'primary':'')).join('')+'</div>';
+if(v==='profile')h+=`<form id="editProfile" class="account-form"><label for="alias">Demo display name</label><input id="alias" maxlength="60" value="${esc(profile.name)}" required><label><input id="compact" type="checkbox" ${profile.compact?'checked':''}> Compact workspace spacing</label><button>Save profile settings</button></form><h3>Quick actions</h3><div class="actions">${[['start','Create business'],['continue','Continue simulation'],['lab','Compare strategies'],['opt','Optimize budget'],['reportpage','Generate report']].map(([a,t])=>btn(t,a)).join('')}</div><h3>Recent activity</h3><p>${historyLog.map(esc).join('<br>')||'No activity this session.'}</p>`;if(v==='profile')h+=`<div class="account-item"><h3>My profile</h3><p>Display name: ${esc(profile.name)}</p><small>Email: not connected · Demo session</small>${btn('Email verification','verify')}${btn('Change or recover password','reset')}</div><div class="account-links">${btn('Continue to simulator','start','primary')}${btn('Log out of demo','logout')}${btn('Delete demo account','delete','account-danger')}</div>`;
+if(v==='businesses')h+=`<h3>My businesses</h3>${btn('Save current business','savebusiness','primary')}<div class="account-list">${businesses.length?businesses.map((x,i)=>`<div class="account-item"><strong>${esc(x.name)}</strong><small>${esc(industryName(x))} · ${esc(x.product)}</small>${btn('Open business','business:'+i)}</div>`).join(''):'<p>No demo businesses saved yet. Set up a business in the simulator first.</p>'}</div>${btn('Open business setup','start')}`;
+if(v==='scenarios')h+=`<h3>Saved simulations</h3><small>Existing browser-local scenarios, not private account data.</small><div class="account-list">${saved.length?saved.map((x,i)=>`<div class="account-item"><strong>${esc(x.name)}</strong><small>${esc(x.state.name)} · ${esc(industryName(x.state))}</small>${btn('Open scenario','scenario:'+i)}</div>`).join(''):'<p>No saved scenarios. Create one in Scenario Lab.</p>'}</div>${btn('Open Scenario Lab','lab','primary')}`;
+if(v==='reports')h+=`<h3>My reports</h3>${btn('Save current report snapshot','savereport','primary')}<div class="account-list">${reports.length?reports.map((x,i)=>`<div class="account-item"><strong>${esc(x.name)}</strong><small>${esc(x.date)} · Profit ${money(x.profit)}</small>${btn('Download snapshot','report:'+i)}</div>`).join(''):'<p>No reports saved in this demo session.</p>'}</div>${btn('Open report generator','reportpage')}`;
+if(v==='delete')h+=`<div class="account-note">Delete the temporary demo profile, saved demo businesses and report snapshots? Existing browser-local Scenario Lab records will not be deleted.</div>${btn('Confirm delete demo profile','confirmdelete','account-danger')} ${btn('Cancel','profile')}`;
+}content.innerHTML=h;}
+function launch(v){dialog.close();smoothGo(v)}
+function clear(){profile=null;businesses=[];reports=[];historyLog=[];document.body.classList.remove('compact');open.textContent='Account';show('signup')}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-auth]');if(a){
+   show(a.id==='welcomeLogin'?'login':profile?'profile':a.dataset.auth);
+   dialog.showModal()
+ }});open.addEventListener('click',()=>{show(profile?'profile':'signup');dialog.showModal()});document.getElementById('accountClose').addEventListener('click',closeAccount);
+content.addEventListener('submit',e=>{if(e.target.id==='editProfile'){e.preventDefault();profile.name=$('alias').value.trim()||'Demo User';profile.compact=$('compact').checked;document.body.classList.toggle('compact',profile.compact);logEvent('Updated demo profile');return show('profile')}if(e.target.id!=='accountPreviewForm')return;e.preventDefault();profile={name:document.getElementById('demoName')?.value.trim()||'Demo User'};open.textContent='My account';
+ if(document.querySelector?.('#intro')){
+   dialog.close();
+   $('welcomeState').textContent='Demo profile ready. Press Start to continue.';
+   $('welcomeStart').setAttribute('aria-label','Start with demo profile');
+   $('welcomeStart').focus();
+   return;
+ }
+ show('profile')});
+content.addEventListener('click',e=>{let a=e.target.closest('[data-account]')?.dataset.account;if(!a)return;if(a==='togglepass'){const x=$('samplePassword');x.type=x.type==='password'?'text':'password';e.target.textContent=x.type==='password'?'Show sample password':'Hide sample password';return}if(['signup','login','google','reset','verify','profile','businesses','scenarios','reports','delete'].includes(a))return show(a);if(a==='guest'&&document.querySelector?.('#intro')){profile=null;open.textContent='Account';$('welcomeState').textContent='Guest mode. Press Start to continue.';$('welcomeStart').removeAttribute('aria-label');dialog.close();$('welcomeStart').focus();return}
+if(a==='guest'){industryChosen=false;return launch(1)}if(a==='opt')return launch(5);if(a==='continue')return launch(2);if(a==='start'){industryChosen=false;return launch(1)}if(a==='logout'&&content.animate&&!reduce.matches){
+ const logo=dialog.querySelector('.brand');
+ logo.animate([{transform:'scale(1)'},{transform:'scale(1.1)',filter:'blur(2px)'},{transform:'scale(1)'}],{duration:550});
+ content.animate([{opacity:1},{opacity:0,transform:'scale(.88)'}],{duration:280}).onfinish=()=>{clear();show('login')};return}if(a==='logout'||a==='confirmdelete')return clear();if(a==='lab')return launch(4);if(a==='reportpage')return launch(7);if(a==='savebusiness'){logEvent('Saved business · '+s.name);businesses.push(structuredClone(s));return show('businesses')}if(a==='savereport'){logEvent('Saved report · '+s.name);const r=calc(s);reports.push({name:s.name,date:new Date().toLocaleString(),profit:r.profit,text:reportText()});return show('reports')}if(a.startsWith('business:')){s=structuredClone(businesses[+a.split(':')[1]]);industryChosen=true;dialog.close();page=2;render();window.scrollTo(0,0);return}if(a.startsWith('scenario:')){s=structuredClone(saved[+a.split(':')[1]].state);industryChosen=true;return launch(2)}if(a.startsWith('report:')){const r=reports[+a.split(':')[1]],url=URL.createObjectURL(new Blob([r.text],{type:'text/plain'})),link=document.createElement('a');link.href=url;link.download='mixpilot-demo-report.txt';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}});
+})();
+wireExperience();openDashboard();
+</script></body></html>
